@@ -1,0 +1,60 @@
+{
+  "description": "Jason jumps off a rooftop into a pool and gets WASTED; Windah: 'harusnya gak mati, gue kecewa' Source = .cache/wizzclip/windah-gtavi-kolam/source.mp4 (also Drive clip-src/windah-gtavi-kolam.mp4): 4 pieces (T 2307.4-2310.2, A 2298.7-2310.4, B 2354.1-2358.0, C 2448.25-2472.75) of windah-live13/stream-2047-2147.mp4 (h2) in output order, 1080p30 re-encoded and joined. Cuts: T t 2308.00-2309.60 = local 0.60-2.20 -> output 0.00-1.60; A t 2299.30-2309.80 = local 3.40-13.90 -> output 1.60-12.10; B t 2354.70-2357.45 = local 15.10-17.85 -> output 12.10-14.85; C t 2448.85-2450.40 = local 19.00-20.55 -> output 14.85-16.40; C t 2452.90-2456.20 = local 23.05-26.35 -> output 16.40-19.70; C t 2456.22-2468.70 = local 26.37-38.85 -> output 19.70-32.18; C t 2469.10-2472.15 = local 39.25-42.30 -> output 32.18-35.23. Beats in stream order: frame-0 teaser (h2 38:28, WASTED + facepalm); the countdown and jump, 'YOLO, mau rampok bank kok takut', hitting the pool edge, WASTED (h2 38:19-38:30); 'gak masuk akal, harusnya gak mati' (h2 39:15); the rant over the loading screen: 'kekecewaan terbesar gue itu kolam renang', the water-bucket story, 'gue kecewa' (h2 40:49-41:12). Word timings from faster-whisper medium on the scan's boost.wav. CUT: 'anjir' (h2 38:59), 'jadi kecancel anjir' (39:00), the rifle loading-screen art (40:32-40:47). The game named in the rant is spoken only; captions say 'game lain'. No guns, gore or revealing outfits in frame (WASTED is the red screen only). Main 35.23 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 352x264 at (1568,516) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'LOMPAT KE KOLAM', line 2 Volt 'MALAH WASTED', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-kolam",
+    "youtube": "Qi_ySF2S3ms",
+    "url": "https://www.youtube.com/watch?v=Qi_ySF2S3ms",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-kolam.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.20,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.40:13.90,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=15.10:17.85,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=19.00:20.55,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=23.05:26.35,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=26.37:38.85,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=39.25:42.30,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:a]atrim=0.60:2.20,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.50:d=0.1[a1];",
+    "[0:a]atrim=3.40:13.90,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=10.40:d=0.1[a2];",
+    "[0:a]atrim=15.10:17.85,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.65:d=0.1[a3];",
+    "[0:a]atrim=19.00:20.55,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.45:d=0.1[a4];",
+    "[0:a]atrim=23.05:26.35,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.20:d=0.1[a5];",
+    "[0:a]atrim=26.37:38.85,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=12.38:d=0.1[a6];",
+    "[0:a]atrim=39.25:42.30,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.95:d=0.1[a7];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7]concat=n=7:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=352:264:1568:516,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-14.13:measured_TP=0.26:measured_LRA=13.40:measured_thresh=-24.77:offset=0.67:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-kolam.mp4"
+}

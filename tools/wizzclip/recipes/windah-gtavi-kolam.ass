@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:35.23,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}LOMPAT KE KOLAM\N{\c&H0029FCE6&}MALAH WASTED
+Dialogue: 0,0:00:00.00,0:00:35.23,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:01.74,0:00:03.22,Sub,,0,0,0,,{\an5\pos(540,905)}SATU, {\c&H00EFF3F4&}GAK DALEM{\c&H0029FCE6&} INI
+Dialogue: 1,0:00:03.26,0:00:04.54,Sub,,0,0,0,,{\an5\pos(540,905)}DUA, TIGA, {\c&H00EFF3F4&}GO{\c&H0029FCE6&}
+Dialogue: 1,0:00:04.56,0:00:05.94,Sub,,0,0,0,,{\an5\pos(540,905)}READY AJA, {\c&H00EFF3F4&}YOLO{\c&H0029FCE6&}
+Dialogue: 1,0:00:05.96,0:00:07.42,Sub,,0,0,0,,{\an5\pos(540,905)}RAMPOK BANK {\c&H00EFF3F4&}KOK TAKUT{\c&H0029FCE6&}
+Dialogue: 1,0:00:12.18,0:00:14.00,Sub,,0,0,0,,{\an5\pos(540,905)}EH, {\c&H00EFF3F4&}GAK MASUK AKAL{\c&H0029FCE6&} TUH
+Dialogue: 1,0:00:14.02,0:00:14.80,Sub,,0,0,0,,{\an5\pos(540,905)}HARUSNYA {\c&H00EFF3F4&}GAK MATI{\c&H0029FCE6&}
+Dialogue: 1,0:00:14.92,0:00:16.38,Sub,,0,0,0,,{\an5\pos(540,905)}HARUSNYA {\c&H00EFF3F4&}GAK MATI{\c&H0029FCE6&}!
+Dialogue: 1,0:00:16.46,0:00:18.28,Sub,,0,0,0,,{\an5\pos(540,905)}KECEWA {\c&H00EFF3F4&}TERBESAR{\c&H0029FCE6&} GUE
+Dialogue: 1,0:00:18.30,0:00:19.68,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}KOLAM RENANG{\c&H0029FCE6&} KOK MATI
+Dialogue: 1,0:00:19.74,0:00:20.98,Sub,,0,0,0,,{\an5\pos(540,905)}DI GAME LAIN...
+Dialogue: 1,0:00:21.00,0:00:21.72,Sub,,0,0,0,,{\an5\pos(540,905)}GUE {\c&H00EFF3F4&}LOMPAT TINGGI{\c&H0029FCE6&}
+Dialogue: 1,0:00:21.74,0:00:24.14,Sub,,0,0,0,,{\an5\pos(540,905)}AMBIL {\c&H00EFF3F4&}EMBER AIR{\c&H0029FCE6&}, LOMPAT
+Dialogue: 1,0:00:24.16,0:00:26.46,Sub,,0,0,0,,{\an5\pos(540,905)}TARUH {\c&H00EFF3F4&}EMBER AIR{\c&H0029FCE6&}
+Dialogue: 1,0:00:26.48,0:00:29.98,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}GAK MATI{\c&H0029FCE6&}, CUY
+Dialogue: 1,0:00:30.04,0:00:32.10,Sub,,0,0,0,,{\an5\pos(540,905)}INI {\c&H00EFF3F4&}ENTAH KENAPA{\c&H0029FCE6&} MATI
+Dialogue: 1,0:00:32.24,0:00:33.88,Sub,,0,0,0,,{\an5\pos(540,905)}GUE {\c&H00EFF3F4&}KECEWA{\c&H0029FCE6&}, JUJUR
+Dialogue: 1,0:00:33.90,0:00:35.18,Sub,,0,0,0,,{\an5\pos(540,905)}GUE {\c&H00EFF3F4&}KECEWA{\c&H0029FCE6&}!
+Dialogue: 2,0:00:01.70,0:00:04.50,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}NYOBA LOMPAT DARI ATAP

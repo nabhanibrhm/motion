@@ -1,0 +1,44 @@
+{
+ "ancaman-0.wav": {
+  "key": "9bf39777a77dc5273910954be03d3d768f703d0108889a15c73f25a4830712fe",
+  "sha256": "f85b2315076764bcabd57f59dd813d137fe22f6415a6fa73085a9f58f7866ad5",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 164
+ },
+ "gubernur-0.wav": {
+  "key": "23ec7aef057ee83116058c6684389dd0bbe35b2f269ff5ebaa8345b6a46aa512",
+  "sha256": "f38c912433e6231b79eae68859321381b51220e96f8e4ce031c7c33a9554b913",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 111
+ },
+ "hook-0.wav": {
+  "key": "2b1f22ab8e8fe94df9be1f8e5c4c047b8a46e8f22d96ea9a7ffde1fb9fea9a22",
+  "sha256": "f29d5a68914e63db70be23666de97895a8223d9330fcbd448770bd579a81c51a",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 114
+ },
+ "massa-0.wav": {
+  "key": "d1adac5c5d9a99313485cd84025d29246bdaa037d54322ae20ee1c45e2733849",
+  "sha256": "beeea878215b973401750e675848d5d33560c98fb79fbb8de51d9ecf12865810",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 161
+ },
+ "penutup-0.wav": {
+  "key": "d54762852eccd3108e9126915da3a445a6394dee297a347aa1f394d29fcebc4d",
+  "sha256": "9a32389534fd26632a1bd6d92631598adfe317a8751958309ceda9eab048d23c",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 107
+ },
+ "polisi-0.wav": {
+  "key": "4fe3b6c5d8878716b588fa139eb173b50e60664ea75ddb5bb0c4598bb396e784",
+  "sha256": "b7b2b036c05499a4bc630a60e9b99bd23050ef994e0e933374e390ce1f20a87b",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 151
+ },
+ "tanya-0.wav": {
+  "key": "b92e79ba7d317b2ccf03a358de30dedfd89b4a844d6f2e7b28ea09c14c61840d",
+  "sha256": "f6f6632518353216e89faee248cc9a762b287229fb52e33f8f06f847f467c490",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 44
+ }
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "silva",
+  "number": 32,
+  "title": "4 Siswi SMA Jadi Tersangka",
+  "category": "Berita",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "HOTWIZZ #14",
+      "steps": 7
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hw-hook",
+      "props": {
+        "label": "TERSANGKA",
+        "kicker": "MALANG · RABU MALAM 25 NOV",
+        "headline": "4 SISWI SMA\n*JADI TERSANGKA*",
+        "claim": "Seorang siswi *17 tahun* meninggal usai dianiaya",
+        "tag": "IDENTITAS ANAK DIRAHASIAKAN · UU SPPA PASAL 19",
+        "person": {
+          "name": "Kombes Danang Setiyo",
+          "role": "Kapolresta Malang Kota",
+          "photo": null
+        },
+        "cue": "tersangka",
+        "stamp": {
+          "text": "TERSANGKA",
+          "cue": "meninggal"
+        },
+        "introCover": true
+      }
+    },
+    {
+      "id": "polisi",
+      "file": "scenes/polisi.js"
+    },
+    {
+      "id": "ancaman",
+      "template": "hw-number",
+      "props": {
+        "label": "ANCAMAN",
+        "kicker": "PASAL 80 JO 76C UU PERLINDUNGAN ANAK",
+        "value": "7,5",
+        "unit": "TAHUN",
+        "countUp": false,
+        "caption": "Maksimal penjara untuk anak: *½ dari ancaman 15 tahun*",
+        "source": "UU 11/2012 (SPPA) Pasal 81 ayat 2 · pasal: detik, Solo Balapan",
+        "cue": "pasalnya"
+      }
+    },
+    {
+      "id": "tanya",
+      "template": "hw-art",
+      "props": {
+        "label": "KAMU PILIH?",
+        "kicker": "TULIS DI KOMENTAR",
+        "art": "gavel",
+        "headline": "MAKS SETENGAH\n*ADIL NGGAK?*",
+        "sub": "Bukan nasihat hukum · vonis di tangan hakim",
+        "cue": "adil"
+      }
+    },
+    {
+      "id": "massa",
+      "file": "scenes/massa.js"
+    },
+    {
+      "id": "gubernur",
+      "template": "hw-quote",
+      "props": {
+        "label": "KATA GUBERNUR",
+        "kicker": "TAKZIAH · 27 NOV",
+        "person": {
+          "name": "Khofifah Indar Parawansa",
+          "role": "Gubernur Jawa Timur",
+          "photo": "people/khofifah.jpg",
+          "credit": "Pemprov Jawa Timur (domain publik)"
+        },
+        "quote": "Insya Allah akan melaksanakan niat baik almarhumah untuk bisa mengantarkan ibunya menjalankan ibadah umrah",
+        "source": "Maklumat, JPNN Jatim",
+        "date": "27 Nov 2026",
+        "cue": "Khofifah"
+      }
+    },
+    {
+      "id": "penutup",
+      "template": "hw-cover",
+      "props": {
+        "label": "UPDATE",
+        "lines": [
+          {
+            "text": "JAWAB DI KOMENTAR",
+            "style": "kicker",
+            "cue": "Jadi"
+          },
+          {
+            "text": "MAKS SETENGAH, *ADIL NGGAK?*",
+            "cue": "adil"
+          },
+          {
+            "text": "FOLLOW UNTUK UPDATE",
+            "style": "cta",
+            "cue": "follow"
+          }
+        ],
+        "cover": {
+          "title": "*4 SISWI SMA*\nJADI TERSANGKA\nMAKS 7,5 TAHUN?",
+          "chip": "KORBAN 17 TAHUN · MALANG",
+          "person": {
+            "name": "Khofifah Indar Parawansa",
+            "role": "Gubernur Jawa Timur",
+            "photo": "people/khofifah.jpg",
+            "credit": "Pemprov Jawa Timur (domain publik)"
+          }
+        }
+      }
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

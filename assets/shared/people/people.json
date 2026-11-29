@@ -253,6 +253,17 @@
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Amran_Sulaiman_(2025).png",
       "author": "Badan Pangan Nasional",
       "licence": "Public domain"
+    },
+    {
+      "slug": "khofifah",
+      "file": "people/khofifah.jpg",
+      "name": "Khofifah Indar Parawansa",
+      "role": "Gubernur Jawa Timur",
+      "roleAsOf": "2026-11",
+      "credit": "Pemprov Jawa Timur (domain publik)",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Khofifah_Indar_Parawansa,_Official_Potrait_2025.png",
+      "author": "Pemerintah Provinsi Jawa Timur",
+      "licence": "Public domain"
     }
   ]
 }
