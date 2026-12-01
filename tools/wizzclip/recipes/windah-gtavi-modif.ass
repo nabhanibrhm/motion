@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:39.35,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}MODIF PALING MAHAL\N{\c&H0029FCE6&}LANGSUNG NABRAK
+Dialogue: 0,0:00:00.00,0:00:39.35,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:01.74,0:00:02.96,Sub,,0,0,0,,{\an5\pos(540,905)}SPIONNYA GUE KASIH
+Dialogue: 1,0:00:02.98,0:00:05.38,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}24K GOLD{\c&H0029FCE6&} YA
+Dialogue: 1,0:00:05.42,0:00:07.15,Sub,,0,0,0,,{\an5\pos(540,905)}NICE, {\c&H00EFF3F4&}PALING MAHAL{\c&H0029FCE6&}
+Dialogue: 1,0:00:07.32,0:00:08.94,Sub,,0,0,0,,{\an5\pos(540,905)}GUE MAU YANG...
+Dialogue: 1,0:00:08.96,0:00:10.45,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}24K GOLD{\c&H0029FCE6&}, PALING MAHAL
+Dialogue: 1,0:00:10.68,0:00:12.56,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}ACHIEVEMENT{\c&H0029FCE6&}!
+Dialogue: 1,0:00:12.58,0:00:14.10,Sub,,0,0,0,,{\an5\pos(540,905)}NICE, BOOST
+Dialogue: 1,0:00:14.18,0:00:15.90,Sub,,0,0,0,,{\an5\pos(540,905)}NITRO {\c&H00EFF3F4&}PALING MAHAL{\c&H0029FCE6&}
+Dialogue: 1,0:00:15.96,0:00:16.58,Sub,,0,0,0,,{\an5\pos(540,905)}NITRO {\c&H00EFF3F4&}PALING MAHAL{\c&H0029FCE6&}
+Dialogue: 1,0:00:16.80,0:00:18.30,Sub,,0,0,0,,{\an5\pos(540,905)}KURSINYA {\c&H00EFF3F4&}DOWNGRADE{\c&H0029FCE6&}
+Dialogue: 1,0:00:18.36,0:00:20.15,Sub,,0,0,0,,{\an5\pos(540,905)}YANG STOCK {\c&H00EFF3F4&}100 DOLAR{\c&H0029FCE6&}
+Dialogue: 1,0:00:20.32,0:00:22.50,Sub,,0,0,0,,{\an5\pos(540,905)}KURSI GUE {\c&H00EFF3F4&}LEBIH MAHAL{\c&H0029FCE6&}
+Dialogue: 1,0:00:22.58,0:00:23.50,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}PALING MAHAL{\c&H0029FCE6&}
+Dialogue: 1,0:00:23.57,0:00:24.37,Sub,,0,0,0,,{\an5\pos(540,905)}YUK, PUSH MISI
+Dialogue: 1,0:00:24.39,0:00:25.39,Sub,,0,0,0,,{\an5\pos(540,905)}PAKAI {\c&H00EFF3F4&}MOBIL BARU{\c&H0029FCE6&}
+Dialogue: 1,0:00:25.41,0:00:28.25,Sub,,0,0,0,,{\an5\pos(540,905)}HANDLINGNYA {\c&H00EFF3F4&}MANTAP{\c&H0029FCE6&}
+Dialogue: 1,0:00:30.77,0:00:31.99,Sub,,0,0,0,,{\an5\pos(540,905)}LIHAT, {\c&H00EFF3F4&}NABRAK{\c&H0029FCE6&}
+Dialogue: 1,0:00:32.03,0:00:32.85,Sub,,0,0,0,,{\an5\pos(540,905)}GUE REVIEW NABRAK
+Dialogue: 1,0:00:32.91,0:00:33.97,Sub,,0,0,0,,{\an5\pos(540,905)}GARA-GARA GUE
+Dialogue: 1,0:00:33.99,0:00:35.55,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}UPGRADE BUMPER{\c&H0029FCE6&}
+Dialogue: 1,0:00:35.61,0:00:36.59,Sub,,0,0,0,,{\an5\pos(540,905)}NABRAK MOBIL
+Dialogue: 1,0:00:36.63,0:00:37.90,Sub,,0,0,0,,{\an5\pos(540,905)}LANGSUNG {\c&H00EFF3F4&}ANCUR{\c&H0029FCE6&}
+Dialogue: 1,0:00:38.09,0:00:39.30,Sub,,0,0,0,,{\an5\pos(540,905)}UDAH GUE {\c&H00EFF3F4&}REVIEW{\c&H0029FCE6&} YA
+Dialogue: 2,0:00:01.60,0:00:04.40,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}MODIF MOBIL KELUARGA

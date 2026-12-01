@@ -1,0 +1,58 @@
+{
+  "description": "Windah boasts 'IQ dan ketenangan' after escaping in a stolen police car, then flies off a bridge into the river and restarts Source = .cache/wizzclip/windah-gtavi-iq/source.mp4 (also Drive clip-src/windah-gtavi-iq.mp4): 4 pieces (T 2159.4-2162.1, A 2045.2-2055.3, B 2126.4-2142.5, C 2148.9-2174.6) of windah-live15/stream-1955-2055.mp4 (h1) in output order, 1080p30 re-encoded and joined. Cuts: T t 2160.00-2161.50 = local 0.60-2.10 -> output 0.00-1.50; A t 2045.80-2054.75 = local 3.30-12.25 -> output 1.50-10.45; B t 2127.00-2141.90 = local 13.40-28.30 -> output 10.45-25.35; C t 2149.60-2153.70 = local 29.60-33.70 -> output 25.35-29.45; C t 2154.50-2160.00 = local 34.50-40.00 -> output 29.45-34.95; C t 2166.00-2174.00 = local 46.00-54.00 -> output 34.95-42.95. Beats in stream order: frame-0 teaser (h1 36:00, the police car in the river); 'ada solusi dari segala hal ... tenang' after the failed try (34:06); the escape and the boast 'itu doang coy ... IQ dan ketenangan ya' (35:27-35:41); 'kalem, kalem ... epic moment', off the bridge into the river (35:50-36:00); 'restart gak sih? restart!' with the pause menu (36:08-36:14). Word timings from faster-whisper medium on boost.wav (English pass for the game lines). CUT: the game's English swear (35:47.5), Jason's 'shit' (35:54), the chase 34:15-35:27 (police lights, no gunfire seen). No guns drawn in the kept pieces. Main 42.95 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,568) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'IQ DAN KETENANGAN', line 2 Volt 'LANGSUNG RESTART', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-iq",
+    "youtube": "FqsOxDalo6U",
+    "url": "https://www.youtube.com/watch?v=FqsOxDalo6U",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-iq.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.10,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.30:12.25,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=13.40:28.30,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=29.60:33.70,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=34.50:40.00,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=46.00:54.00,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:a]atrim=0.60:2.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.40:d=0.1[a1];",
+    "[0:a]atrim=3.30:12.25,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=8.85:d=0.1[a2];",
+    "[0:a]atrim=13.40:28.30,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=14.80:d=0.1[a3];",
+    "[0:a]atrim=29.60:33.70,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.00:d=0.1[a4];",
+    "[0:a]atrim=34.50:40.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=5.40:d=0.1[a5];",
+    "[0:a]atrim=46.00:54.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=7.90:d=0.1[a6];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6]concat=n=6:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:568,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-9.44:measured_TP=0.70:measured_LRA=8.50:measured_thresh=-19.88:offset=1.24:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-iq.mp4"
+}

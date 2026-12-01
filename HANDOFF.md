@@ -1,10 +1,24 @@
-# Handoff: production status (18 Nov 2026)
+# Handoff: production status (1 Dec 2026)
 
 Commit only when requested. Before changes, read `ai-routing.md` and route by the current shared-module responsibilities there.
 
 ## Claude: start here
 
 **The shared application is implemented, all seven original episodes are migrated, and episodes 08 (`ump`), 09 (`sadap`) and 10 (`ksp`) were produced on it end to end. Continue from it; do not repeat the migration or copy an old episode project.** The branch is `hyperframes` (refactor committed as `1f67202`, later work on top), pushed to `origin/hyperframes` up to this handoff. Preserve existing modified and untracked work.
+
+**1 Dec 2026 (Windows): stream #16 recorded and scanned; idea list on Drive; 5 Wizz Clip clips built (modif, iq from stream #15; the 3-part "putus" arc from stream #16).**
+
+- **Stream #16** (`1WWDTsOVT1g`, "JASON DAN LUCIA TOLONG JANGAN PUTUS BAD ENDING....", live 19:32:46 to ~01:12 WIB, ~5 h 39 min): `windah-live16/stream-1932-2032` through `-2332-0032` (3600 s each), then the last batch failed and the tail refetch got `stream-0032-0113.mp4` (39:20) from the VOD. All on Drive `GTA6/live16-2026-11-30/` and scanned. Chat covers the whole stream (84.9K messages).
+  - `ideas-live16.md` (Drive): 5 hours + the last 40 min, ★ 2 per part, a 12-row picks table. Running thread "putus / bad ending" (chat says Jason and Lucia broke up, Windah keeps saying "gak putus"). Off-limits: h2 25:19–27:00 (perfume self-promo), h2 58:14–58:30 (betting app), h2 22:19–23:19 (catfight + platform name).
+- **`windah_recipe.py`:** `FACES['live15']` and `FACES['live16']` = (1552, 568, 368, 276); the stream #15 cam sits lower than #14, and #16 uses the same spot.
+- **Clips built, not posted** (`out/wizzclip/`, captions next to them, sources on Drive `GTA6/clip-src/`, specs/recipes in git):
+  - `windah-gtavi-modif.mp4` (43.4 s, stream #15 h1): the family SUV modded with "yang paling mahal" everything, then crashed seconds after leaving the shop. Teaser = the flipped car next to the gold SUV.
+  - `windah-gtavi-iq.mp4` (47.0 s, stream #15 h1): "ada solusi dari segala hal … IQ dan ketenangan", then he drives off a bridge into the river. Teaser = the police car in the river.
+  - **"Putus" arc, 3 parts (user picked h1 ★1, h2 ★2, h5 ★2; post in order, ≥2 h apart):**
+    - `windah-gtavi-putusarc1.mp4` (45.4 s, h1): "berdoa supaya nggak putus", Lucia's short texts ("ciri-ciri orang selingkuh?"), the silent treatment at home, "tetep true ending".
+    - `windah-gtavi-putusarc2.mp4` (33.6 s, h2): Lucia calls and Jason doesn't pick up, Windah hoarse from "debat sama bocil bad ending", her texts ("masih peduli, cuy"). Lucia's sports bra is blurred in the alley and hallway (blur keys are **1-based cut numbers**). The pause-menu piece (18:53) was dropped because chat usernames show.
+    - `windah-gtavi-putusarc3.mp4` (37.5 s, h5): "Raul yang suruh jaga jarak, bukan putus", "so sweet", then the two in bed ("aman, ini gak putus"). Teaser and ending use the bed shots (dark, under a blanket); an exterior shot runs h5 ~33:53–33:57, so cuts avoid it. Cut: "idiot" (1:57), "ngajak tidur" (26:51), the swear at 27:06.
+- **Still open:** posted clips to move to `uploaded/` once reported (modif, iq, putusarc1–3, kolam, hantu, silva, wibu, maafortu, stylist, Cerita P1); Ulta Levenia (police statement check or HotWizz episode, user hasn't answered); stream #12 hour 5 a/b/c; Cerita P2/P3 held.
 
 **30 Nov 2026 (Windows): streams #14 and #15 recorded and scanned; idea lists on Drive; 2 Wizz Clip clips built (kolam, hantu); HotWizz #14 `silva` (episode 32) built.**
 
@@ -18,7 +32,7 @@ Commit only when requested. Before changes, read `ai-routing.md` and route by th
 - **Clips built, not posted** (`out/wizzclip/`, captions next to them, sources on Drive `GTA6/clip-src/`, specs/recipes in git):
   - `windah-gtavi-kolam.mp4` (39.2 s, stream #13 h2 ~38:20–41:10): Jason jumps off a rooftop into a pool and gets WASTED (it's Jason, not Lucia). Captions kept ≤22 chars (wider ones overflow); "Minecraft" is only spoken, never captioned.
   - `windah-gtavi-hantu.mp4` (57.0 s incl. 4 s outro, over the 50 s guideline because it is a compilation): stream #14's four ghost mysteries in stream order (lighthouse, ghost ship, windshield creature, ghost in Lucia's car) with a ghost-ship teaser at frame 0 (the car ghost's face sits below the game crop). Cut: game English swears (timed from the subtitle strip at fps 2; English whisper timing is unreliable), Windah's "anjir"s, the "clip… shit" line, the real horror-game title.
-- `windah_recipe.py`: `FACES['live13']` and `FACES['live14']` = (1568, 516, 352, 264). Stream #15 needs its face rect checked before the first clip.
+- `windah_recipe.py`: `FACES['live13']` and `FACES['live14']` = (1568, 516, 352, 264).
 - **HotWizz #14 `silva` (episode 32), "4 Siswi SMA Jadi Tersangka":** Malang student death, four 16-17-year-old suspects, UU SPPA identity rule (no names, faces or addresses of the children) and half-sentence angle. Rendered to `out/32-silva-short.mp4`, caption `out/caption/32-silva-caption.txt`. Added `khofifah.jpg` (public-domain official portrait) to `assets/shared/people/`.
 - **Still open:** posted clips to move to `uploaded/` once reported (kolam, hantu, silva, plus wibu, maafortu, stylist, Cerita P1); stream #12 hour 5 a/b/c; Cerita P2/P3 held; picks from `ideas-live13/14/15.md`.
 

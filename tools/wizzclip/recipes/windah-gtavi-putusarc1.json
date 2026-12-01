@@ -1,0 +1,64 @@
+{
+  "description": "Chat says Jason and Lucia broke up; Windah reads Lucia's short texts and her silent treatment at home, and still insists it's the true ending Source = .cache/wizzclip/windah-gtavi-putusarc1/source.mp4 (also Drive clip-src/windah-gtavi-putusarc1.mp4): 7 pieces (T 3122.15-3124.75, A 186.35-192.55, B 280.35-289.25, C 298.45-302.25, D 1317.85-1331.05, E 3122.1-3130.3, F 3383.35-3394.7) of windah-live16/stream-1932-2032.mp4 (h1) in output order, 1080p30 re-encoded and joined. Cuts: T t 3122.75-3124.15 = local 0.60-2.00 -> output 0.00-1.40; A t 186.95-191.95 = local 3.20-8.20 -> output 1.40-6.40; B t 280.95-284.00 = local 9.40-12.45 -> output 6.40-9.45; B t 285.95-288.65 = local 14.40-17.10 -> output 9.45-12.15; C t 299.05-301.60 = local 18.30-20.85 -> output 12.15-14.70; D t 1318.45-1324.00 = local 22.10-27.65 -> output 14.70-20.25; D t 1326.45-1330.45 = local 30.10-34.10 -> output 20.25-24.25; E t 3122.70-3129.70 = local 35.30-42.30 -> output 24.25-31.25; F t 3383.95-3394.10 = local 43.50-53.65 -> output 31.25-41.40. Beats in stream order: frame-0 teaser (h1 52:02, Lucia walks past, 'kok gak sapa-sapa?'); 'gue berdoa supaya nggak putus' (3:07); the SMS screen, 'emot-emot doang ... udah bad ending gak? ... jutek-jutek banget' (4:41-5:01); Lucia's heart emoji, 'masih sayang ... ciri-ciri orang selingkuh?' (21:58-22:10); Lucia silent at home, 'ngomong dong' (52:02-52:09); 'tetep true ending ... semua gara-gara gym' (56:24-56:34). Word timings from faster-whisper medium. CUT: a viewer's name (3:12), 'Anjir' (22:56), the underwear wardrobe shot (54:40). No guns in the kept pieces; Lucia only in a tank top seen from behind. Main 41.40 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,568) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'JASON SAMA LUCIA', line 2 Volt 'UDAH BAD ENDING?', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-putusarc1",
+    "youtube": "1WWDTsOVT1g",
+    "url": "https://www.youtube.com/watch?v=1WWDTsOVT1g",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-putusarc1.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.00,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.20:8.20,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=9.40:12.45,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=14.40:17.10,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=18.30:20.85,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=22.10:27.65,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=30.10:34.10,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:v]trim=35.30:42.30,setpts=PTS-STARTPTS,fps=30[v8];",
+    "[0:v]trim=43.50:53.65,setpts=PTS-STARTPTS,fps=30[v9];",
+    "[0:a]atrim=0.60:2.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.30:d=0.1[a1];",
+    "[0:a]atrim=3.20:8.20,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.90:d=0.1[a2];",
+    "[0:a]atrim=9.40:12.45,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.95:d=0.1[a3];",
+    "[0:a]atrim=14.40:17.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.60:d=0.1[a4];",
+    "[0:a]atrim=18.30:20.85,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.45:d=0.1[a5];",
+    "[0:a]atrim=22.10:27.65,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=5.45:d=0.1[a6];",
+    "[0:a]atrim=30.10:34.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.90:d=0.1[a7];",
+    "[0:a]atrim=35.30:42.30,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.90:d=0.1[a8];",
+    "[0:a]atrim=43.50:53.65,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=10.05:d=0.1[a9];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9]concat=n=9:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:568,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-9.81:measured_TP=0.35:measured_LRA=4.50:measured_thresh=-20.37:offset=-0.52:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-putusarc1.mp4"
+}

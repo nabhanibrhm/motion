@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:41.40,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}JASON SAMA LUCIA\N{\c&H0029FCE6&}UDAH BAD ENDING?
+Dialogue: 0,0:00:00.00,0:00:41.40,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI · PART 1 DARI 3
+Dialogue: 1,0:00:01.47,0:00:02.65,Sub,,0,0,0,,{\an5\pos(540,905)}GUE MAU LIAT
+Dialogue: 1,0:00:02.67,0:00:04.40,Sub,,0,0,0,,{\an5\pos(540,905)}AKHIR {\c&H00EFF3F4&}JASON DAN LUCIA{\c&H0029FCE6&}
+Dialogue: 1,0:00:04.45,0:00:05.15,Sub,,0,0,0,,{\an5\pos(540,905)}GUE BERDOA
+Dialogue: 1,0:00:05.19,0:00:06.35,Sub,,0,0,0,,{\an5\pos(540,905)}SUPAYA {\c&H00EFF3F4&}NGGAK PUTUS{\c&H0029FCE6&}
+Dialogue: 1,0:00:06.45,0:00:08.00,Sub,,0,0,0,,{\an5\pos(540,905)}PACARAN MASA BALESNYA
+Dialogue: 1,0:00:08.03,0:00:09.40,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}EMOT-EMOT{\c&H0029FCE6&} GITU DOANG
+Dialogue: 1,0:00:09.58,0:00:11.05,Sub,,0,0,0,,{\an5\pos(540,905)}GUYS, INI UDAH BERAKHIR
+Dialogue: 1,0:00:11.08,0:00:12.10,Sub,,0,0,0,,{\an5\pos(540,905)}KE {\c&H00EFF3F4&}BAD ENDING{\c&H0029FCE6&} GAK?
+Dialogue: 1,0:00:12.26,0:00:13.82,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}JUTEK-JUTEK{\c&H0029FCE6&} BANGET, CUY
+Dialogue: 1,0:00:13.88,0:00:14.65,Sub,,0,0,0,,{\an5\pos(540,905)}NGOBROLNYA
+Dialogue: 1,0:00:14.79,0:00:17.35,Sub,,0,0,0,,{\an5\pos(540,905)}OH, TUH EMOT {\c&H00EFF3F4&}LOVE{\c&H0029FCE6&}
+Dialogue: 1,0:00:17.41,0:00:18.65,Sub,,0,0,0,,{\an5\pos(540,905)}KITA MASIH {\c&H00EFF3F4&}SAYANG{\c&H0029FCE6&}
+Dialogue: 1,0:00:18.67,0:00:20.20,Sub,,0,0,0,,{\an5\pos(540,905)}SATU SAMA LAIN, GUYS
+Dialogue: 1,0:00:20.34,0:00:21.10,Sub,,0,0,0,,{\an5\pos(540,905)}TAPI KOK BALESNYA
+Dialogue: 1,0:00:21.14,0:00:22.65,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}PENDEK-PENDEK{\c&H0029FCE6&}, JUTEK
+Dialogue: 1,0:00:22.70,0:00:24.20,Sub,,0,0,0,,{\an5\pos(540,905)}CIRI-CIRI ORANG {\c&H00EFF3F4&}SELINGKUH{\c&H0029FCE6&}?
+Dialogue: 1,0:00:24.37,0:00:25.70,Sub,,0,0,0,,{\an5\pos(540,905)}KOK GAK {\c&H00EFF3F4&}SAPA-SAPA{\c&H0029FCE6&}?
+Dialogue: 1,0:00:25.73,0:00:27.60,Sub,,0,0,0,,{\an5\pos(540,905)}GOOD EVENING, HELLO
+Dialogue: 1,0:00:27.65,0:00:29.05,Sub,,0,0,0,,{\an5\pos(540,905)}KOK GAK {\c&H00EFF3F4&}NGOMONG{\c&H0029FCE6&}?
+Dialogue: 1,0:00:30.25,0:00:31.20,Sub,,0,0,0,,{\an5\pos(540,905)}NGOMONG, DONG!
+Dialogue: 1,0:00:31.36,0:00:32.90,Sub,,0,0,0,,{\an5\pos(540,905)}GUYS, GAK PERCAYA GUE
+Dialogue: 1,0:00:32.92,0:00:33.54,Sub,,0,0,0,,{\an5\pos(540,905)}TETEP {\c&H00EFF3F4&}BEST ENDING{\c&H0029FCE6&}
+Dialogue: 1,0:00:33.56,0:00:34.40,Sub,,0,0,0,,{\an5\pos(540,905)}TETEP {\c&H00EFF3F4&}TRUE ENDING{\c&H0029FCE6&}
+Dialogue: 1,0:00:34.44,0:00:36.20,Sub,,0,0,0,,{\an5\pos(540,905)}YANG PENTING KELARIN MISI
+Dialogue: 1,0:00:36.24,0:00:38.10,Sub,,0,0,0,,{\an5\pos(540,905)}LAGI MISI, {\c&H00EFF3F4&}HARUS MENJAUH{\c&H0029FCE6&}
+Dialogue: 1,0:00:39.26,0:00:41.35,Sub,,0,0,0,,{\an5\pos(540,905)}SEMUA GARA-GARA {\c&H00EFF3F4&}GYM{\c&H0029FCE6&} INI
+Dialogue: 2,0:00:01.40,0:00:04.35,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}DRAMA JASON & LUCIA

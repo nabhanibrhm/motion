@@ -1,0 +1,64 @@
+{
+  "description": "Lucia calls Jason and he doesn't pick up, Windah's voice is hoarse from arguing with chat, and Lucia's texts show she still cares Source = .cache/wizzclip/windah-gtavi-putusarc2/source.mp4 (also Drive clip-src/windah-gtavi-putusarc2.mp4): 4 pieces (T 1933.6-1936.4, A 576.7-597.1, B 885.9-896.4, C 1925.0-1936.5) of windah-live16/stream-2032-2132.mp4 (h2) in output order, 1080p30 re-encoded and joined. Cuts: T t 1934.20-1935.80 = local 0.60-2.20 -> output 0.00-1.60; A t 577.30-581.60 = local 3.40-7.70 -> output 1.60-5.90; A t 589.90-592.40 = local 16.00-18.50 -> output 5.90-8.40; A t 594.85-596.45 = local 20.95-22.55 -> output 8.40-10.00; B t 886.50-895.80 = local 23.80-33.10 -> output 10.00-19.30; C t 1925.60-1935.85 = local 34.30-44.55 -> output 19.30-29.55. Beats in stream order: frame-0 teaser (h2 32:14, 'apa sih bocil bad ending'); Lucia calls Jason, 'ini nggak putus ... nggak mau ngangkat dia' (9:37-9:56); the hoarse voice from arguing with 'bocil bad ending' (14:47-14:56); Lucia's texts to Jason, 'masih peduli, cuy' (32:06-32:16). Word timings from faster-whisper medium. CUT: the pause-menu chat window with usernames (18:53-19:03). Lucia's sports bra blurred in the alley and hallway pieces; no swears or guns in the kept pieces. Main 29.55 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,568) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'BOCIL BILANG BAD ENDING', line 2 Volt 'WINDAH: GAK PUTUS!', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-putusarc2",
+    "youtube": "1WWDTsOVT1g",
+    "url": "https://www.youtube.com/watch?v=1WWDTsOVT1g",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-putusarc2.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.20,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.40:7.70,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=16.00:18.50,setpts=PTS-STARTPTS,fps=30,split=2[b3a][b3b];",
+    "[b3b]crop=360:600:660:380,boxblur=luma_radius=30:luma_power=3[b3c];",
+    "[b3a][b3c]overlay=660:380:enable='gte(t,0.00)'[v3];",
+    "[0:v]trim=20.95:22.55,setpts=PTS-STARTPTS,fps=30,split=2[b4a][b4b];",
+    "[b4b]crop=340:540:690:360,boxblur=luma_radius=30:luma_power=3[b4c];",
+    "[b4a][b4c]overlay=690:360:enable='gte(t,0.00)'[v4];",
+    "[0:v]trim=23.80:33.10,setpts=PTS-STARTPTS,fps=30,split=2[b5a][b5b];",
+    "[b5b]crop=900:780:540:300,boxblur=luma_radius=30:luma_power=3[b5c];",
+    "[b5a][b5c]overlay=540:300:enable='gte(t,0.00)'[v5];",
+    "[0:v]trim=34.30:44.55,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:a]atrim=0.60:2.20,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.50:d=0.1[a1];",
+    "[0:a]atrim=3.40:7.70,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.20:d=0.1[a2];",
+    "[0:a]atrim=16.00:18.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.40:d=0.1[a3];",
+    "[0:a]atrim=20.95:22.55,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.50:d=0.1[a4];",
+    "[0:a]atrim=23.80:33.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=9.20:d=0.1[a5];",
+    "[0:a]atrim=34.30:44.55,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=10.15:d=0.1[a6];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6]concat=n=6:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:568,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-11.68:measured_TP=0.23:measured_LRA=16.80:measured_thresh=-22.46:offset=-0.62:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-putusarc2.mp4"
+}

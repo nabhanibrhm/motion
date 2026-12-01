@@ -1,0 +1,60 @@
+{
+  "description": "Windah tells chat the distance is a mission order, not a breakup, then Jason and Lucia end up cuddling in bed: 'aman, ini gak putus' Source = .cache/wizzclip/windah-gtavi-putusarc3/source.mp4 (also Drive clip-src/windah-gtavi-putusarc3.mp4): 6 pieces (T 2036.8-2039.4, A 83.4-99.1, B 1617.4-1621.6, C 1980.2-1986.1, D 2023.0-2033.8, E 2036.7-2041.9) of windah-live16/stream-2332-0032.mp4 (h5) in output order, 1080p30 re-encoded and joined. Cuts: T t 2037.40-2038.80 = local 0.60-2.00 -> output 0.00-1.40; A t 84.00-86.75 = local 3.20-5.95 -> output 1.40-4.15; A t 90.40-98.45 = local 9.60-17.65 -> output 4.15-12.20; B t 1618.00-1621.00 = local 18.90-21.90 -> output 12.20-15.20; C t 1980.80-1985.50 = local 23.10-27.80 -> output 15.20-19.90; D t 2023.60-2033.15 = local 29.00-38.55 -> output 19.90-29.45; E t 2037.30-2041.30 = local 39.80-43.80 -> output 29.45-33.45. Beats in stream order: frame-0 teaser (h5 33:57, the two in bed in the morning); 'bocil asbun ... harus make distance, Raul yang ngomong, gak ada hubungan sama putus' (1:24-1:38); Lucia's text, 'so sweet banget' (26:58-27:01); the bedroom, 'akur lagi nih ... sayang-sayangan ... cium-ciuman', the two in bed (33:01-33:54); 'aman, ini gak putus' over the morning bed shot (33:57-34:01). Word timings from faster-whisper medium. CUT: 'idiot' (1:57), 'ngajak tidur' (26:51-26:55), the swear at 27:06. The bed scene is dark and covered (blanket, shoulders only). Main 33.45 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,568) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'KATA BOCIL PUTUS', line 2 Volt 'NIH MALAH MESRA', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-putusarc3",
+    "youtube": "1WWDTsOVT1g",
+    "url": "https://www.youtube.com/watch?v=1WWDTsOVT1g",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-putusarc3.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.00,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.20:5.95,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=9.60:17.65,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=18.90:21.90,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=23.10:27.80,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=29.00:38.55,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=39.80:43.80,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:a]atrim=0.60:2.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.30:d=0.1[a1];",
+    "[0:a]atrim=3.20:5.95,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.65:d=0.1[a2];",
+    "[0:a]atrim=9.60:17.65,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=7.95:d=0.1[a3];",
+    "[0:a]atrim=18.90:21.90,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.90:d=0.1[a4];",
+    "[0:a]atrim=23.10:27.80,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.60:d=0.1[a5];",
+    "[0:a]atrim=29.00:38.55,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=9.45:d=0.1[a6];",
+    "[0:a]atrim=39.80:43.80,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.90:d=0.1[a7];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7]concat=n=7:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:568,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-9.78:measured_TP=0.38:measured_LRA=21.20:measured_thresh=-21.99:offset=-0.02:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-putusarc3.mp4"
+}

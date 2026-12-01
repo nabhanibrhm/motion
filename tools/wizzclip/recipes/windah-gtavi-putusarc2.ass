@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:29.55,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}BOCIL BILANG BAD ENDING\N{\c&H0029FCE6&}WINDAH: GAK PUTUS!
+Dialogue: 0,0:00:00.00,0:00:29.55,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI · PART 2 DARI 3
+Dialogue: 1,0:00:01.62,0:00:04.15,Sub,,0,0,0,,{\an5\pos(540,905)}TELEPON YA, TELEPON
+Dialogue: 1,0:00:04.76,0:00:05.85,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}TELEPONNYA{\c&H0029FCE6&}, TELEPON!
+Dialogue: 1,0:00:05.98,0:00:06.75,Sub,,0,0,0,,{\an5\pos(540,905)}NGGAK, INI {\c&H00EFF3F4&}NGGAK PUTUS{\c&H0029FCE6&}
+Dialogue: 1,0:00:06.80,0:00:07.68,Sub,,0,0,0,,{\an5\pos(540,905)}PERCAYA BANGET GUE
+Dialogue: 1,0:00:07.72,0:00:08.35,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}NGGAK PUTUS{\c&H0029FCE6&}!
+Dialogue: 1,0:00:08.47,0:00:09.55,Sub,,0,0,0,,{\an5\pos(540,905)}ADUH, {\c&H00EFF3F4&}NGGAK MAU NGANGKAT{\c&H0029FCE6&}
+Dialogue: 1,0:00:09.59,0:00:09.95,Sub,,0,0,0,,{\an5\pos(540,905)}DIA, GUYS
+Dialogue: 1,0:00:10.10,0:00:11.65,Sub,,0,0,0,,{\an5\pos(540,905)}KENAPA SUARANYA {\c&H00EFF3F4&}SERAK{\c&H0029FCE6&}?
+Dialogue: 1,0:00:11.70,0:00:12.38,Sub,,0,0,0,,{\an5\pos(540,905)}GARA-GARA DEBAT MULU
+Dialogue: 1,0:00:12.40,0:00:13.25,Sub,,0,0,0,,{\an5\pos(540,905)}SAMA {\c&H00EFF3F4&}BOCIL BAD ENDING{\c&H0029FCE6&}
+Dialogue: 1,0:00:13.28,0:00:13.80,Sub,,0,0,0,,{\an5\pos(540,905)}CAPER BANGET
+Dialogue: 1,0:00:13.82,0:00:15.00,Sub,,0,0,0,,{\an5\pos(540,905)}BIKIN {\c&H00EFF3F4&}SAKIT SUARA{\c&H0029FCE6&} GUE
+Dialogue: 1,0:00:15.74,0:00:17.02,Sub,,0,0,0,,{\an5\pos(540,905)}KEMARIN LIVE {\c&H00EFF3F4&}8 JAM{\c&H0029FCE6&}
+Dialogue: 1,0:00:17.06,0:00:18.48,Sub,,0,0,0,,{\an5\pos(540,905)}LIVE LAGI, DEBAT LAGI
+Dialogue: 1,0:00:18.54,0:00:19.25,Sub,,0,0,0,,{\an5\pos(540,905)}SAMA {\c&H00EFF3F4&}BOCIL BAD ENDING{\c&H0029FCE6&}
+Dialogue: 1,0:00:19.34,0:00:20.35,Sub,,0,0,0,,{\an5\pos(540,905)}OH, INI KITA NGE-SMS
+Dialogue: 1,0:00:20.40,0:00:22.30,Sub,,0,0,0,,{\an5\pos(540,905)}KITA MASIH {\c&H00EFF3F4&}CURHAT{\c&H0029FCE6&}
+Dialogue: 1,0:00:22.34,0:00:24.50,Sub,,0,0,0,,{\an5\pos(540,905)}MASIH CERITA KE JASON
+Dialogue: 1,0:00:24.54,0:00:25.70,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}MASIH PEDULI{\c&H0029FCE6&}, CUY
+Dialogue: 1,0:00:26.64,0:00:27.60,Sub,,0,0,0,,{\an5\pos(540,905)}MASIH PEDULI, GUYS
+Dialogue: 1,0:00:27.90,0:00:29.50,Sub,,0,0,0,,{\an5\pos(540,905)}APA SIH {\c&H00EFF3F4&}BOCIL BAD ENDING{\c&H0029FCE6&}
+Dialogue: 2,0:00:01.60,0:00:04.30,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}LUCIA TELEPON JASON
