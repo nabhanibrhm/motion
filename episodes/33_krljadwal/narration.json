@@ -1,0 +1,70 @@
+{
+  "comment": "KASUS #19 'Jadwal Baru KRL: Keretamu Makin Lama?' (script-short.md, sources there). Say map under cartesia.say: top-level say is only read by Supertonic.",
+  "source": "cartesia",
+  "cartesia": {
+    "say": {
+      "KRL": "ka er el",
+      "KAI": "ka a i"
+    }
+  },
+  "speakers": {
+    "mog": {
+      "supertonic": { "voice": "M1", "speed": 1, "range": 1.5 },
+      "cartesia": { "speed": 1.08 }
+    },
+    "wec": {
+      "supertonic": { "voice": "F2", "speed": 1, "range": 1.4 }
+    }
+  },
+  "chapters": [
+    { "id": "kasus", "title": "Jadwal Baru KRL: Keretamu Makin Lama?" }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "kasus",
+      "lines": [
+        { "speaker": "wec", "text": "Kamu naik KRL tiap hari? Sejak jadwal baru Selasa, stasiun penuh sesak dan kereta Bekasi datang lebih lama." }
+      ]
+    },
+    {
+      "id": "fakta",
+      "chapter": "kasus",
+      "lines": [
+        { "speaker": "mog", "text": "Artinya, berangkat lebih awal. Kata KAI Commuter, jarak antar kereta di jam sibuk naik dari lima belas jadi tujuh belas menit, karena semua kereta jarak jauh kini wajib berhenti di Bekasi." },
+        { "speaker": "wec", "text": "Kamu ngalamin juga? Tulis lintas kamu di komentar." }
+      ]
+    },
+    {
+      "id": "reaksi",
+      "chapter": "kasus",
+      "lines": [
+        { "speaker": "mog", "text": "Penumpang lintas Bogor mengeluh kereta delapan gerbong: baru sampai Bojonggede, napas aja susah. Ada juga yang kesal, jadwalnya baru keluar di hari yang sama." }
+      ]
+    },
+    {
+      "id": "sisi",
+      "chapter": "kasus",
+      "lines": [
+        { "speaker": "wec", "text": "Penumpukan terjadi di Sudirman, Tanah Abang, dan Duri. KAI Commuter minta maaf, dan berjanji mengevaluasi jadwal." },
+        { "speaker": "mog", "text": "Padahal, total perjalanan KRL justru naik jadi seribu tujuh puluh sembilan per hari." }
+      ]
+    },
+    {
+      "id": "vonis",
+      "chapter": "kasus",
+      "lines": [
+        { "speaker": "wec", "text": "Kasus ditutup: jadwal baru bikin stasiun padat, KAI janji evaluasi. Lintasmu makin parah? Tulis di komentar!", "after": 1.2 }
+      ]
+    }
+  ]
+}

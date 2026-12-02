@@ -1,10 +1,17 @@
-# Handoff: production status (1 Dec 2026)
+# Handoff: production status (2 Dec 2026)
 
 Commit only when requested. Before changes, read `ai-routing.md` and route by the current shared-module responsibilities there.
 
 ## Claude: start here
 
 **The shared application is implemented, all seven original episodes are migrated, and episodes 08 (`ump`), 09 (`sadap`) and 10 (`ksp`) were produced on it end to end. Continue from it; do not repeat the migration or copy an old episode project.** The branch is `hyperframes` (refactor committed as `1f67202`, later work on top), pushed to `origin/hyperframes` up to this handoff. Preserve existing modified and untracked work.
+
+**2 Dec 2026 (Windows): KASUS #19 `krljadwal` (episode 33) voiced and rendered; stream #17 recorded and scanned; Wizz Clip pesawat + parasut built; putus Part 1/2 posted.**
+
+- **33 `krljadwal` (KASUS #19) "Jadwal Baru KRL: Keretamu Makin Lama?"**: Gapeka 2026 on KRL Jabodetabek from Tue 1 Dec. Blue Line peak headway ~15 → ~17 min (KAI Commuter: all long-distance trains must stop at Bekasi), crowding at Sudirman / Tanah Abang / Duri, KAI apology + promised evaluation, trips 1,065 → 1,079. New **reaksi** scene: three commuter quotes, unnamed, by line only (Kompas ×2, Liputan6). Animated side-view KRL trains in every scene (a local `train()` SVG helper copied into each scene file): train pulling in on the hook, a two-train headway diagram whose gap stretches 15 → 17, a packed 8-car train in reaksi, dense vs sparse train streams after "Padahal", a train over the departure board on the cover. Sources S1-S7 and "Jangan dipakai" (160→122 trips, Green Line fault, feeder trips, Nambo: single-outlet or conflicting) in `script-short.md`; no Kemenhub/DPR reaction found as of 2 Des ~17:00. First voice take 63.5 s, so hook/reaksi/vonis were shortened and re-voiced (~380 credits). Master `out/33-krljadwal-short.mp4` (Windows only): 60.0 s, -14.0 LUFS, -0.9 dBTP; caption `out/caption/33-krljadwal-caption.txt` (589 chars). **Not posted.** Follow-up the same day KAI announces the evaluation result / a revised timetable, or the DPR/Kemenhub respond.
+- **Stream #17** (`R8qAK6u_o9Y`, 1 Dec 20:49:37 to ~01:52 WIB): 5 hour files + a 143 s tail in `windah-live17/` and Drive `GTA6/live17-2026-12-01/`; live chat dropped at 22:30, so the full replay was refetched (`chat/R8qAK6u_o9Y.live_chat.json`). `ideas-live17.md` on Drive (10-row picks table; putus thread pays off: h1★1 → h4★1 → h5★1 could be a 3-part arc). `FACES['live17']` = (1552, 532, 368, 276), 36 px higher than #16.
+- **Wizz Clip built, not posted** (specs/recipes in git, sources on Drive `clip-src/`): `windah-gtavi-pesawat.mp4` (38.0 s, h5: Lucia lands the hijacked airliner in the bay; swear subtitle and Lucia's wet top blurred) and `windah-gtavi-parasut.mp4` (43.3 s, h2: storm seaplane, grass landing, selfie, parachute onto the roof, then Windah's "klip ya, bikin epic moment"; platform-name line and campaign chant cut).
+- **Posted:** putus arc Part 1 and Part 2 (moved to `out/wizzclip/uploaded/`, Drive sources deleted). Part 3 still to post (≥2 h after Part 2). Local mp4s of streams #10-#14 deleted (scans kept).
 
 **1 Dec 2026 (Windows): stream #16 recorded and scanned; idea list on Drive; 5 Wizz Clip clips built (modif, iq from stream #15; the 3-part "putus" arc from stream #16).**
 
