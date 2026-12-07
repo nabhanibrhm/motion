@@ -1,0 +1,104 @@
+{
+  "source": "cartesia",
+  "cartesia": {
+    "say": {
+      "ACL": "ei si el"
+    }
+  },
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "Sempurna di Asia, Kelima di Liga"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Enam laga di Asia, enam kali menang, tapi di liga, Persib Bandung baru di posisi kelima."
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Mereka juara grup ACL Two dengan poin sempurna. Menurut kamu, mereka bisa juara Asia? Tulis di komentar."
+        }
+      ]
+    },
+    {
+      "id": "surabaya",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Semalam di Surabaya, Persib Bandung sempat tertinggal dari Persebaya lewat penalti di akhir babak pertama."
+        }
+      ]
+    },
+    {
+      "id": "balik",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Lalu babak kedua jadi milik mereka: tiga gol, dan menang tiga lawan satu di kandang lawan."
+        }
+      ]
+    },
+    {
+      "id": "klasemen",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Tapi pemuncak klasemen masih unggul empat poin, dan tiga tim lain juga ada di atas mereka."
+        }
+      ]
+    },
+    {
+      "id": "jadwal",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Babak enam belas besar menunggu Februari nanti, dan undian lawannya digelar sepuluh hari lagi."
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Jadi, liga atau Asia, mana yang harus diprioritaskan? Jawab di komentar."
+        }
+      ]
+    }
+  ]
+}

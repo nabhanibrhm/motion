@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "persib",
+  "number": 38,
+  "title": "Sempurna di Asia, Kelima di Liga",
+  "category": "Olahraga",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "SPORTWIZZ #03",
+      "steps": 7
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "asia",
+      "file": "scenes/asia.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "surabaya",
+      "file": "scenes/surabaya.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "balik",
+      "file": "scenes/balik.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "klasemen",
+      "file": "scenes/klasemen.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "jadwal",
+      "file": "scenes/jadwal.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "penutup",
+      "file": "scenes/penutup.js",
+      "bg": "#0E0F12"
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

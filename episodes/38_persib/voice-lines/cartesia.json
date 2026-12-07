@@ -1,0 +1,44 @@
+{
+ "asia-0.wav": {
+  "key": "f3bfcca780e6d4ae8c42d4704b5751011de192aa19009c671b2b48125340fb50",
+  "sha256": "193278ea17e437986c71b5b2906875faa37f3d925374950f236ca3875dcbf9c7",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 109
+ },
+ "balik-0.wav": {
+  "key": "b8f2d01b9770d7150df771ffb2a2058c75f89cf5d251f0d67e04739b9d9a8290",
+  "sha256": "c3e7977745af6702366eea2e2f7b9318ad1a8d6e1c494193f13a1ecedd99ccc0",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 90
+ },
+ "hook-0.wav": {
+  "key": "bb4dd4708bd7a1daec25394c5e04a6b5bd4a1f8a55254f22e5e6dc4ba6b71be0",
+  "sha256": "a722549d6653681fe02a17e8d83f3cd521060d9e12da779bd09be44e27148da9",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 88
+ },
+ "jadwal-0.wav": {
+  "key": "f0f625e62cbc50719cfa4520f52bafc30fa39264717b8d91627ed704f47f324b",
+  "sha256": "44f067bcc5372076dbba541320110df89913c240b97149e6caf623b08fae7c15",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 94
+ },
+ "klasemen-0.wav": {
+  "key": "181e7582273686877fbd6e590bfb253605a6e591048c35fb35d2fe82ee1d7ecf",
+  "sha256": "7c01d485b626954e3eb0e4e76e8dde2c87ce476fe093848bdad2ed70be06708f",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 90
+ },
+ "penutup-0.wav": {
+  "key": "3f998bbde80bea375448856f394b88772efb3c5df5feeb9234d4afbafea83790",
+  "sha256": "224d5d046f1487f4254232b80f2571da5aa1dcc5b9b62c47b7474923911fbd8b",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 72
+ },
+ "surabaya-0.wav": {
+  "key": "c1779504ae28896ee8282ea43ca51ebfbaaf7bdfa3c2748ad9e87bcb8ea2e673",
+  "sha256": "7f6970c528842d29e7adf5076c96c4425182197e99aeb7ad0a7babb02b476492",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 106
+ }
+}
