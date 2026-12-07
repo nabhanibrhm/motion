@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:40.50,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}JASON LUCIA MATI\N{\c&H0029FCE6&}PURA-PURA GAK TAU AJA
+Dialogue: 0,0:00:00.00,0:00:40.50,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:02.32,0:00:04.75,Sub,,0,0,0,,{\an5\pos(540,905)}ULANG AJA GAK SIH?
+Dialogue: 1,0:00:04.80,0:00:06.70,Sub,,0,0,0,,{\an5\pos(540,905)}ANGGAP {\c&H00EFF3F4&}GAK TERJADI APA-APA{\c&H0029FCE6&}
+Dialogue: 1,0:00:06.97,0:00:08.69,Sub,,0,0,0,,{\an5\pos(540,905)}2 TAHUN KEMUDIAN
+Dialogue: 1,0:00:09.01,0:00:11.00,Sub,,0,0,0,,{\an5\pos(540,905)}SIAPA TAU {\c&H00EFF3F4&}MASIH HIDUP{\c&H0029FCE6&}
+Dialogue: 1,0:00:11.25,0:00:13.00,Sub,,0,0,0,,{\an5\pos(540,905)}GAK ADA {\c&H00EFF3F4&}TOMBOL RESTART{\c&H0029FCE6&}
+Dialogue: 1,0:00:13.13,0:00:14.55,Sub,,0,0,0,,{\an5\pos(540,905)}UDAH TERLANJUR {\c&H00EFF3F4&}KECEWA{\c&H0029FCE6&}
+Dialogue: 1,0:00:15.30,0:00:16.75,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}CUT{\c&H0029FCE6&} AJA, SETUJU GAK?
+Dialogue: 1,0:00:16.87,0:00:17.70,Sub,,0,0,0,,{\an5\pos(540,905)}GOODBYE LIVE CHAT
+Dialogue: 1,0:00:17.81,0:00:18.75,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}PURA-PURA{\c&H0029FCE6&} AJA GAK SIH?
+Dialogue: 1,0:00:18.83,0:00:22.45,Sub,,0,0,0,,{\an5\pos(540,905)}KITA {\c&H00EFF3F4&}CUT{\c&H0029FCE6&} AJA, SETUJU GAK?
+Dialogue: 1,0:00:22.93,0:00:23.80,Sub,,0,0,0,,{\an5\pos(540,905)}TOMMY {\c&H00EFF3F4&}YATIM PIATU{\c&H0029FCE6&}
+Dialogue: 1,0:00:23.88,0:00:26.20,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}PURA-PURA{\c&H0029FCE6&} GAK TAU
+Dialogue: 1,0:00:26.30,0:00:27.45,Sub,,0,0,0,,{\an5\pos(540,905)}GOODBYE LIVE CHAT
+Dialogue: 1,0:00:27.52,0:00:28.60,Sub,,0,0,0,,{\an5\pos(540,905)}PURA-PURA GAK TAU YA
+Dialogue: 1,0:00:30.17,0:00:30.85,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}TROFI EMAS{\c&H0029FCE6&}
+Dialogue: 1,0:00:30.89,0:00:32.90,Sub,,0,0,0,,{\an5\pos(540,905)}TAPI JASON LUCIA-NYA {\c&H00EFF3F4&}MATI{\c&H0029FCE6&}
+Dialogue: 1,0:00:32.95,0:00:34.60,Sub,,0,0,0,,{\an5\pos(540,905)}KALIAN {\c&H00EFF3F4&}TIDAK INGAT{\c&H0029FCE6&} APA-APA?
+Dialogue: 1,0:00:34.69,0:00:36.05,Sub,,0,0,0,,{\an5\pos(540,905)}LET'S GO!
+Dialogue: 2,0:00:02.20,0:00:06.75,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}ENDING: JASON & LUCIA MATI
+Dialogue: 2,0:00:36.90,0:00:40.50,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}JASON & LUCIA HIDUP LAGI

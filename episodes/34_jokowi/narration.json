@@ -1,0 +1,91 @@
+{
+  "source": "cartesia",
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "Jokowi: Saya Tidak Perintahkan Makar"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Jokowi buka suara. Ia menegaskan tidak pernah memerintahkan penyadapan, makar, apalagi pembunuhan terhadap Presiden Prabowo."
+        }
+      ]
+    },
+    {
+      "id": "tahu",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Lewat video di akun pribadinya Jumat malam, Jokowi mengaku baru tahu soal dugaan penyadapan dan makar setelah ramai di ruang publik."
+        }
+      ]
+    },
+    {
+      "id": "tanya",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Menurut kamu, pernyataan ini cukup menjawab? Tulis di komentar."
+        }
+      ]
+    },
+    {
+      "id": "dekat",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Orang-orang dekatnya sudah dimintai keterangan Bareskrim, termasuk Ketum Projo Budi Arie dan ajudannya. Kata Jokowi, itu wajar, dan ia menghormati asas praduga tak bersalah."
+        }
+      ]
+    },
+    {
+      "id": "kasus",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Sejauh ini, empat perwira tinggi polisi jadi tersangka penyadapan, dan nama Jokowi tidak ada di daftar tersangka. Di tengah kasus ini, Gibran sudah mundur dari kursi wapres, dan MPR memilih penggantinya sebelas Desember."
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Jadi, kamu percaya pernyataan Jokowi? Jawab di komentar, dan follow untuk update kasusnya.",
+          "after": 1.4
+        }
+      ]
+    }
+  ],
+  "say": {}
+}

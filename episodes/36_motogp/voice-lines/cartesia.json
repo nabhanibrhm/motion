@@ -1,0 +1,44 @@
+{
+ "bezzecchi-0.wav": {
+  "key": "394a5619b33fab13dcd787ea1ed4ab75b329a85c69f514b6f51582d985ae7825",
+  "sha256": "12985ce4f13040284fa9c59247876c0861c3c6cc16dcff707d859cbbae41ad8e",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 134
+ },
+ "comeback-0.wav": {
+  "key": "4beadde7774b8f7719751214acc393ac7995dbe48f96d5916e514f7c442e27df",
+  "sha256": "c5b563a8b9365e50e1487bac7ab88131879cd4fa1979ea3c132629cab4442e4a",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 129
+ },
+ "gelar-0.wav": {
+  "key": "9853956df5170203b35127db6251c868f28e2e3c6c651a3cc1805dd2a5dce9df",
+  "sha256": "91c9d08936053d9cfed443b851a3a3f6783ad82d99358d71b01456fd9bcbaffa",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 100
+ },
+ "hook-0.wav": {
+  "key": "90f27f8beb1d0309c4b3b42eb6e9378d7ac348dbadbd132b9834d8e8b002ef80",
+  "sha256": "cb05dff58f15874b3535d7fd6aa25e145c5f87b3966250e964615c9244dddb59",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 96
+ },
+ "mandalika-0.wav": {
+  "key": "f2d559fa6007ccb3956c9b76d9a6a4075a0301ea46764eb75f59b44033f95c54",
+  "sha256": "7cea53e0d714a2bdf7495b1c77b94f25567331eb0b9d4cd9a822f4a45126f47c",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 110
+ },
+ "pensiun-0.wav": {
+  "key": "1b65d3cb68674858e91b72d8263e4139d363fb0b78101ff7fc62fe60235476db",
+  "sha256": "e3e2ec6bc2e4fb9644371dd0652ecbd0c9e616bdb02f005838ca046e9033a142",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 108
+ },
+ "penutup-0.wav": {
+  "key": "ae3cc6f85ae523c453ae0ef790c280bc0052773d8646204afc7d25dd4ae273f2",
+  "sha256": "3edf64cdbd14521ae50561a890905295455354993e5669b2fec79761fb67e367",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 137
+ }
+}

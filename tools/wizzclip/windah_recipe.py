@@ -8,7 +8,7 @@ Writes tools/wizzclip/recipes/<slug>.{json,ass}; render with `python tools/wizzc
 Never regenerate a recipe that was already posted: write a NEW spec/slug so old renders stay reproducible.
 Env: WINDAH_SPECS (specs dir, default tools/wizzclip/specs), WINDAH_OUT (output dir, default tools/wizzclip/recipes; for tests).
 
-A spec defines: yt, base, cuts, hook, subs, freeze, endcap, srcdesc, beats, what, optional blurs.
+A spec defines: yt, base, cuts, hook, subs, freeze, endcap, srcdesc, beats, what, optional blurs and beeps [(key, file s, file e)] (swears muted + 1 kHz tone).
 Optional: srcslug (reuse another clip's .cache/wizzclip/<srcslug>/source.mp4, default = slug),
           layout ('classic' default | 'face'), face, game,
           tag (credit line, default 'WINDAH BASUDARA · GTA VI'),
@@ -94,7 +94,7 @@ HERE = Path(__file__).resolve().parent
 R = os.environ.get('WINDAH_OUT') or (HERE / 'recipes').as_posix()
 R = R.rstrip('/') + '/'
 SPECS = os.environ.get('WINDAH_SPECS') or (HERE / 'specs').as_posix()
-FACES = {'live17': (1552, 532, 368, 276), 'live16': (1552, 568, 368, 276), 'live15': (1552, 568, 368, 276), 'live14': (1568, 516, 352, 264), 'live13': (1568, 516, 352, 264), 'live12': (1568, 516, 352, 264), 'live11': (1568, 516, 352, 264), 'live10': (1568, 516, 352, 264), 'live9': (1568, 516, 352, 264), 'live8': (1480, 516, 440, 330), 'live7': (1480, 516, 440, 330), 'live6': (1520, 552, 400, 300), 'live4': (1480, 560, 440, 330), 'live3': (1480, 686, 440, 330), 'live5': (1480, 538, 440, 330)}
+FACES = {'live19': (1552, 572, 368, 276), 'live18': (1552, 572, 368, 276), 'live17': (1552, 532, 368, 276), 'live16': (1552, 568, 368, 276), 'live15': (1552, 568, 368, 276), 'live14': (1568, 516, 352, 264), 'live13': (1568, 516, 352, 264), 'live12': (1568, 516, 352, 264), 'live11': (1568, 516, 352, 264), 'live10': (1568, 516, 352, 264), 'live9': (1568, 516, 352, 264), 'live8': (1480, 516, 440, 330), 'live7': (1480, 516, 440, 330), 'live6': (1520, 552, 400, 300), 'live4': (1480, 560, 440, 330), 'live3': (1480, 686, 440, 330), 'live5': (1480, 538, 440, 330)}
 # 'face' layout geometry (output px)
 GAME_Y, FACE_X, FACE_Y, FACE_IW, FACE_IH, FACE_B = 364, 276, 994, 520, 390, 4
 HOOK_Y, TAG_Y, SUB_Y = 318, 326, 905
@@ -102,7 +102,7 @@ LABEL_Y = 450
 P = r'{\c&H00EFF3F4&}'; V = r'{\c&H0029FCE6&}'
 slug = sys.argv[1]; arg = sys.argv[2] if len(sys.argv) > 2 else None
 HS = int(sys.argv[3]) if len(sys.argv) > 3 else 68
-blurs = {}; layout = 'classic'; face = None; game = None; srcslug = slug
+beeps = []; blurs = {}; layout = 'classic'; face = None; game = None; srcslug = slug
 tag = 'WINDAH BASUDARA · GTA VI'; labels = []
 exec(open(os.path.join(SPECS, slug + '.py'), encoding='utf-8').read())
 FACE_LAYOUT = layout == 'face'
@@ -196,7 +196,17 @@ for i, ((k, s, e), (inp, a, b)) in enumerate(zip(cuts, src_of), 1):
 for i, ((k, s, e), (inp, a, b)) in enumerate(zip(cuts, src_of), 1):
     d = round(e - s, 2)
     pad = f",apad=pad_dur={freeze}" if (i == n and freeze) else ""
-    afc.append(f"[{inp}:a]atrim={a:.2f}:{b:.2f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st={d - 0.1:.2f}:d=0.1{pad}[a{i}];")
+    mute = ''.join(f",volume=0:enable='between(t,{bs - s:.2f},{be - s:.2f})'" for bk, bs, be in beeps if bk == k and be > s and bs < e)
+    afc.append(f"[{inp}:a]atrim={a:.2f}:{b:.2f},asetpts=PTS-STARTPTS{mute},afade=t=in:st=0:d=0.04,afade=t=out:st={d - 0.1:.2f}:d=0.1{pad}[a{i}];")
+# beeps: (key, file s, file e) -> output-time ranges; the game audio is muted there (above) and a 1 kHz tone is mixed in
+bout = []
+for (k, s, e), o0 in zip(cuts, outs):
+    bout += [(round(o0 + max(bs, s) - s, 2), round(o0 + min(be, e) - s, 2)) for bk, bs, be in beeps if bk == k and be > s and bs < e]
+BEEP = ''
+if bout:
+    on = '+'.join(f"between(t,{x:.2f},{y:.2f})" for x, y in bout)
+    BEEP = (f"[am0];sine=frequency=1000:sample_rate=48000:duration={main},volume=0.18,volume=0:enable='eq({on},0)',"
+            f"aformat=channel_layouts=stereo[bp];[am0][bp]amix=inputs=2:duration=first:normalize=0")
 fc += afc
 fc.append(''.join(f"[v{i}][a{i}]" for i in range(1, n + 1)) + f"concat=n={n}:v=1:a=1[cv][ca];")
 if FACE_LAYOUT:
@@ -211,7 +221,7 @@ else:
 fc += ["[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
        "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
        "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
-       "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+       f"[ca]aresample=48000,aformat=channel_layouts=stereo{BEEP}[am];",
        "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
        "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];"]
 
@@ -221,7 +231,7 @@ if arg == 'measure':
     for inp in inputs:
         p = src if inp['path'] == 'source' else inp['path'].replace('campaign:', f'{REPO.as_posix()}/tools/wizzclip/campaigns/motionklip/')
         cmd += [x for x in inp.get('args', []) if x not in ('-threads', '3')] + ['-i', p]
-    g = ''.join(afc) + ''.join(f"[a{i}]" for i in range(1, n + 1)) + f"concat=n={n}:v=0:a=1,aresample=48000,aformat=channel_layouts=stereo[am];" \
+    g = ''.join(afc) + ''.join(f"[a{i}]" for i in range(1, n + 1)) + f"concat=n={n}:v=0:a=1,aresample=48000,aformat=channel_layouts=stereo{BEEP}[am];" \
         + "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];[am][ao]concat=n=2:v=0:a=1,loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json[a]"
     r = subprocess.run(cmd + ['-filter_complex', g, '-map', '[a]', '-f', 'null', '-'], capture_output=True, text=True)
     m = re.search(r"\{[^{}]*input_i[^{}]*\}", r.stderr, re.S)

@@ -1,0 +1,74 @@
+{
+  "description": "After the bad ending kills Jason and Lucia, Windah begs chat to pretend it never happened and the game hands him a gold trophy for it Source = .cache/wizzclip/windah-gtavi-pura/source.mp4 (also Drive clip-src/windah-gtavi-pura.mp4): 11 pieces (T 2626.7-2630.1, A 2439.3-2445.05, B 2452.3-2457.8, C 2485.2-2488.4, D 2491.1-2494.55, E 2493.35-2497.0, F 2499.6-2506.85, G 2594.8-2600.85, H 2625.3-2630.8, I 2648.5-2652.85, J 2665.4-2671.0) of windah-live19/stream-2208-2308.mp4 (h4) in output order, 1080p30 re-encoded and joined. Cuts: T t 2627.30-2629.50 = local 0.60-2.80 -> output 0.00-2.20; A t 2439.90-2444.45 = local 4.00-8.55 -> output 2.20-6.75; B t 2452.90-2457.20 = local 9.75-14.05 -> output 6.75-11.05; C t 2485.80-2487.80 = local 15.25-17.25 -> output 11.05-13.05; D t 2491.70-2493.95 = local 18.45-20.70 -> output 13.05-15.30; E t 2493.95-2496.40 = local 21.90-24.35 -> output 15.30-17.75; F t 2500.20-2506.25 = local 25.55-31.60 -> output 17.75-23.80; G t 2595.40-2600.25 = local 32.80-37.65 -> output 23.80-28.65; H t 2625.90-2630.20 = local 38.85-43.15 -> output 28.65-32.95; I t 2649.10-2652.25 = local 44.35-47.50 -> output 32.95-36.10; J t 2666.00-2670.40 = local 48.70-53.10 -> output 36.10-40.50. Beats in stream order: frame-0 teaser (h4 43:47, STORY COMPLETE and the trophy pop); over the credits 'ulang aja gak sih ... anggap gak terjadi apa-apa' (40:40-40:44); TWO YEARS LATER, 'siapa tau ada harapan mereka masih hidup' (40:53-40:57); 'gak ada tombol restartnya', 'udah terlanjur kecewa ... cut aja, setuju gak ... goodbye live chat' (41:26-41:36); 'pura-pura ini aja ... kita cut aja ... Tommy yatim piatu' over the epilogue family photo (41:40-41:46); 'pura-pura gak tau ... goodbye live chat' over Cal (43:15-43:20); 'tropi emas tapi Jason Lucia-nya mati' (43:46-43:50); 'kalian tidak ingat apa-apa? let's go' (44:09-44:12); Jason and Lucia alive and hugging (44:26-44:30). Word timings from faster-whisper medium (the scan transcript runs ~3 s early here). Credits with real names blurred (whole gameplay panel) in cuts A, C, D. CUT: the concert/beach (40:09-40:36), the 'Rockstar Games' card (43:00-43:06), Cal's 'No. Fucking. Way.' (43:38), 'anjir' (44:07), the art card with Jason's pistol (43:54), a viewer name after 'Tommy yatim piatu' (41:46). Game subtitles sit below the gameplay crop. Main 40.50 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,572) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'JASON LUCIA MATI', line 2 Volt 'PURA-PURA GAK TAU AJA', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-pura",
+    "youtube": "qE2hvqUhBkM",
+    "url": "https://www.youtube.com/watch?v=qE2hvqUhBkM",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-pura.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.80,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=4.00:8.55,setpts=PTS-STARTPTS,fps=30,split=2[b2a][b2b];",
+    "[b2b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b2c];",
+    "[b2a][b2c]overlay=0:0:enable='gte(t,0.00)'[v2];",
+    "[0:v]trim=9.75:14.05,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=15.25:17.25,setpts=PTS-STARTPTS,fps=30,split=2[b4a][b4b];",
+    "[b4b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b4c];",
+    "[b4a][b4c]overlay=0:0:enable='gte(t,0.00)'[v4];",
+    "[0:v]trim=18.45:20.70,setpts=PTS-STARTPTS,fps=30,split=2[b5a][b5b];",
+    "[b5b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b5c];",
+    "[b5a][b5c]overlay=0:0:enable='gte(t,0.00)'[v5];",
+    "[0:v]trim=21.90:24.35,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=25.55:31.60,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:v]trim=32.80:37.65,setpts=PTS-STARTPTS,fps=30[v8];",
+    "[0:v]trim=38.85:43.15,setpts=PTS-STARTPTS,fps=30[v9];",
+    "[0:v]trim=44.35:47.50,setpts=PTS-STARTPTS,fps=30[v10];",
+    "[0:v]trim=48.70:53.10,setpts=PTS-STARTPTS,fps=30[v11];",
+    "[0:a]atrim=0.60:2.80,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.10:d=0.1[a1];",
+    "[0:a]atrim=4.00:8.55,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.45:d=0.1[a2];",
+    "[0:a]atrim=9.75:14.05,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.20:d=0.1[a3];",
+    "[0:a]atrim=15.25:17.25,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.90:d=0.1[a4];",
+    "[0:a]atrim=18.45:20.70,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.15:d=0.1[a5];",
+    "[0:a]atrim=21.90:24.35,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.35:d=0.1[a6];",
+    "[0:a]atrim=25.55:31.60,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=5.95:d=0.1[a7];",
+    "[0:a]atrim=32.80:37.65,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.75:d=0.1[a8];",
+    "[0:a]atrim=38.85:43.15,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.20:d=0.1[a9];",
+    "[0:a]atrim=44.35:47.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.05:d=0.1[a10];",
+    "[0:a]atrim=48.70:53.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.30:d=0.1[a11];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9][v10][a10][v11][a11]concat=n=11:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:572,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-11.31:measured_TP=0.22:measured_LRA=14.40:measured_thresh=-21.96:offset=-0.14:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-pura.mp4"
+}

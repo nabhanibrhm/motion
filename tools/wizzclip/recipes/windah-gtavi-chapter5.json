@@ -1,0 +1,60 @@
+{
+  "description": "The stream asked whether Jason and Lucia break up; instead they fall asleep together and the game drops CHAPTER V on Windah Source = .cache/wizzclip/windah-gtavi-chapter5/source.mp4 (also Drive clip-src/windah-gtavi-chapter5.mp4): 7 pieces (T 1095.9-1099.1, A 314.7-322.6, B 1054.2-1061.5, C 1071.9-1079.6, D 1082.2-1086.6, E 1090.9-1103.6, F 1182.9-1191.8) of windah-live18/stream-2305-0004.mp4 (h3) in output order, 1080p30 re-encoded and joined. Cuts: T t 1096.50-1098.50 = local 0.60-2.60 -> output 0.00-2.00; A t 315.30-322.00 = local 3.80-10.50 -> output 2.00-8.70; B t 1054.80-1060.90 = local 11.70-17.80 -> output 8.70-14.80; C t 1072.50-1079.00 = local 19.00-25.50 -> output 14.80-21.30; D t 1082.80-1086.00 = local 26.70-29.90 -> output 21.30-24.50; E t 1091.50-1103.00 = local 31.10-42.60 -> output 24.50-36.00; F t 1183.50-1191.20 = local 43.80-51.50 -> output 36.00-43.70. Beats in stream order: frame-0 teaser (h3 18:16, CHAPTER V and Windah's hands on his head); the elevator doubt, 'gue gak percaya bad ending ... Raul mati, duit kita dibekukan' (5:15-5:22); the guest room and the bed, 'Are we gonna be okay?' ... 'You and me' ... 'get some sleep' (17:34-18:06); the CHAPTER V card and TOP OF THE WORLD MA (18:11-18:23); the frozen account, 'duit gue masih dibekukan ... udah ngumpulin 1,5 juta' (19:43-19:51). Word timings from faster-whisper medium. CUT: Giorgio's swearing (17:20-17:30), his Italian lines (17:40-17:52), the wake-up (18:26), Lucia's cropped-hoodie shots (19:05-19:35); the game subtitle bar sits below the gameplay crop. Main 43.70 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,572) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'KATANYA MAU PUTUS?', line 2 Volt 'MALAH CHAPTER 5', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-chapter5",
+    "youtube": "mQ7Hd8780zU",
+    "url": "https://www.youtube.com/watch?v=mQ7Hd8780zU",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-chapter5.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.60,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.80:10.50,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=11.70:17.80,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=19.00:25.50,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=26.70:29.90,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=31.10:42.60,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=43.80:51.50,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:a]atrim=0.60:2.60,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.90:d=0.1[a1];",
+    "[0:a]atrim=3.80:10.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.60:d=0.1[a2];",
+    "[0:a]atrim=11.70:17.80,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.00:d=0.1[a3];",
+    "[0:a]atrim=19.00:25.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.40:d=0.1[a4];",
+    "[0:a]atrim=26.70:29.90,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.10:d=0.1[a5];",
+    "[0:a]atrim=31.10:42.60,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=11.40:d=0.1[a6];",
+    "[0:a]atrim=43.80:51.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=7.60:d=0.1[a7];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7]concat=n=7:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:572,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-11.33:measured_TP=-0.24:measured_LRA=16.60:measured_thresh=-23.36:offset=0.48:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-chapter5.mp4"
+}

@@ -1,0 +1,104 @@
+{
+  "source": "cartesia",
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "MotoGP 2026: Comeback, Juara, Pensiun"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Tertinggal seratus dua poin di bulan Juni, Marc Marquez malah jadi juara dunia MotoGP musim ini."
+        }
+      ]
+    },
+    {
+      "id": "gelar",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Ini gelar kedelapannya di kelas utama, menyamai rekor Giacomo Agostini dan melewati Valentino Rossi."
+        }
+      ]
+    },
+    {
+      "id": "comeback",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Padahal kakinya patah di Prancis dan ia absen di Barcelona. Menurut kamu, ini comeback terbesar dalam sejarah? Tulis di komentar."
+        }
+      ]
+    },
+    {
+      "id": "bezzecchi",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Rivalnya, Marco Bezzecchi, juga menang tujuh grand prix, tapi sempat dilarang balapan di Ceko karena mendorong marsekal, kata steward."
+        }
+      ]
+    },
+    {
+      "id": "mandalika",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Di Mandalika, Bezzecchi juara di depan hampir seratus enam puluh ribu penonton, rekor baru kata penyelenggara."
+        }
+      ]
+    },
+    {
+      "id": "pensiun",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Kejutannya, lima hari setelah juara, Marquez mengumumkan pensiun, dan pamit dengan podium kedua di Valencia."
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Dari Indonesia, Veda Ega Pratama finis ketujuh di Moto3 sebagai rookie. Jadi, Marquez atau Rossi, siapa yang terhebat? Jawab di komentar.",
+          "after": 1.4
+        }
+      ]
+    }
+  ],
+  "say": {
+    "Moto3": "Moto tiga",
+    "MotoGP": "Moto GP"
+  }
+}

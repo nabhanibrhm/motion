@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:47.60,Hook,,0,0,0,,{\an2\pos(540,318)\fs56}{\c&H00EFF3F4&}WINDAH SPEECHLESS\N{\c&H0029FCE6&}LIHAT NIKO BELLIC DARI GTA 4
+Dialogue: 0,0:00:00.00,0:00:47.60,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 2,0:00:00.00,0:00:02.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}NIKO BELLIC (GTA 4)
+Dialogue: 2,0:00:04.60,0:00:09.80,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}NIKO: LIHAT SIAPA INI ... UDAH LAMA YA
+Dialogue: 2,0:00:15.00,0:00:16.60,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}GIORGIO: NIKO BELLIC, SAUDARAKU!
+Dialogue: 2,0:00:24.10,0:00:27.20,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}NIKO: CUMA ADA SATU ALASAN GUE KE SINI
+Dialogue: 2,0:00:36.00,0:00:38.30,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}KIRIMAN 2 MILIAR DOLAR
+Dialogue: 2,0:00:44.10,0:00:47.60,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}GIORGIO: NIKO, AKU MOHON!

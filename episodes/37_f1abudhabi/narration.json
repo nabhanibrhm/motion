@@ -1,0 +1,39 @@
+{
+  "source": "cartesia",
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "say": {
+    "F1": "F satu"
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "F1 Abu Dhabi 2026: Menang, Tapi Bukan Juara"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    { "id": "hook", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Max Verstappen menyalip di lap terakhir kedua dan menang di Abu Dhabi, tapi juara dunianya anak dua puluh tahun." } ] },
+    { "id": "antonelli", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Kimi Antonelli sudah mengunci gelar sebulan lalu di Meksiko, jadi juara dunia termuda dalam sejarah F1. Menurut kamu, dia bakal jadi legenda? Tulis di komentar." } ] },
+    { "id": "start", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Verstappen start keempat, dan kemenangan ini ia persembahkan untuk pamannya yang meninggal pekan itu." } ] },
+    { "id": "rekor", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Ini kemenangan keenamnya di Abu Dhabi, rekor di sirkuit ini, dan yang ketujuh puluh enam sepanjang kariernya." } ] },
+    { "id": "norris", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Dramanya, tiga jam setelah balapan, Lando Norris dihukum lima detik karena keluar lintasan saat bertahan dari George Russell." } ] },
+    { "id": "poin", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Timnya pun turun ke peringkat empat klasemen tim, kalah satu poin, padahal hadiahnya sekitar sepuluh juta dolar, kata media." } ] },
+    { "id": "penutup", "chapter": "update", "lines": [ { "speaker": "wec", "text": "Jadi, Antonelli atau Verstappen, siapa pembalap terbaik musim ini? Jawab di komentar." } ] }
+  ]
+}

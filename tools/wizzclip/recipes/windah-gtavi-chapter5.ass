@@ -1,0 +1,31 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:43.70,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}KATANYA MAU PUTUS?\N{\c&H0029FCE6&}MALAH CHAPTER 5
+Dialogue: 0,0:00:00.00,0:00:43.70,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:02.12,0:00:03.30,Sub,,0,0,0,,{\an5\pos(540,905)}GUE GAK PERCAYA {\c&H00EFF3F4&}BAD ENDING{\c&H0029FCE6&}
+Dialogue: 1,0:00:03.38,0:00:03.85,Sub,,0,0,0,,{\an5\pos(540,905)}DARI TADI BOCIL
+Dialogue: 1,0:00:03.88,0:00:05.30,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}BAD ENDING{\c&H0029FCE6&} MENYERANG
+Dialogue: 1,0:00:05.40,0:00:06.70,Sub,,0,0,0,,{\an5\pos(540,905)}OH IYA, {\c&H00EFF3F4&}RAUL MATI{\c&H0029FCE6&}
+Dialogue: 1,0:00:06.94,0:00:08.05,Sub,,0,0,0,,{\an5\pos(540,905)}DUIT KITA {\c&H00EFF3F4&}DIBEKUKAN{\c&H0029FCE6&}
+Dialogue: 1,0:00:08.12,0:00:08.70,Sub,,0,0,0,,{\an5\pos(540,905)}APAKAH BISA?
+Dialogue: 1,0:00:36.28,0:00:38.40,Sub,,0,0,0,,{\an5\pos(540,905)}TAPI SUMPAH, LIAT
+Dialogue: 1,0:00:38.54,0:00:39.60,Sub,,0,0,0,,{\an5\pos(540,905)}DUIT GUE MASIH {\c&H00EFF3F4&}DIBEKUKAN{\c&H0029FCE6&}
+Dialogue: 1,0:00:39.68,0:00:40.90,Sub,,0,0,0,,{\an5\pos(540,905)}PADAHAL UDAH NGUMPULIN
+Dialogue: 1,0:00:40.94,0:00:43.65,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}1,5 JUTA{\c&H0029FCE6&}, GUYS!
+Dialogue: 2,0:00:09.50,0:00:12.10,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}LUCIA: KITA BAKAL BAIK-BAIK AJA?
+Dialogue: 2,0:00:12.70,0:00:14.80,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}JASON: TENTU AJA
+Dialogue: 2,0:00:16.70,0:00:21.30,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}KAMU DAN AKU
+Dialogue: 2,0:00:21.70,0:00:24.50,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}TIDUR DULU, YUK
+Dialogue: 2,0:00:26.80,0:00:32.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}GAK JADI PUTUS!

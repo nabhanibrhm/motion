@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:46.42,Hook,,0,0,0,,{\an2\pos(540,318)\fs60}{\c&H00EFF3F4&}UDAH 2 JUTA, HATI PENUH\N{\c&H0029FCE6&}TETEP BAD ENDING
+Dialogue: 0,0:00:00.00,0:00:46.42,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:02.10,0:00:04.00,Sub,,0,0,0,,{\an5\pos(540,905)}GUYS, {\c&H00EFF3F4&}GOOD{\c&H0029FCE6&} OR {\c&H00EFF3F4&}BAD ENDING{\c&H0029FCE6&}?
+Dialogue: 1,0:00:06.90,0:00:08.42,Sub,,0,0,0,,{\an5\pos(540,905)}KEL, I MISS YOU SO MUCH
+Dialogue: 1,0:00:09.42,0:00:11.22,Sub,,0,0,0,,{\an5\pos(540,905)}NO. {\c&H00EFF3F4&}NEVER SURRENDER{\c&H0029FCE6&}
+Dialogue: 1,0:00:11.28,0:00:13.02,Sub,,0,0,0,,{\an5\pos(540,905)}I LOVE YOU SO MUCH, LOU
+Dialogue: 1,0:00:13.12,0:00:13.82,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}NEVER SURRENDER{\c&H0029FCE6&}
+Dialogue: 1,0:00:23.82,0:00:25.72,Sub,,0,0,0,,{\an5\pos(540,905)}GUYS, GUE UDAH {\c&H00EFF3F4&}2 JUTA{\c&H0029FCE6&}
+Dialogue: 1,0:00:25.82,0:00:28.52,Sub,,0,0,0,,{\an5\pos(540,905)}HATINYA UDAH {\c&H00EFF3F4&}LENGKAP{\c&H0029FCE6&}
+Dialogue: 1,0:00:28.72,0:00:29.52,Sub,,0,0,0,,{\an5\pos(540,905)}HATINYA MEMBA...
+Dialogue: 1,0:00:31.52,0:00:32.92,Sub,,0,0,0,,{\an5\pos(540,905)}NO, {\c&H00EFF3F4&}TOMMY{\c&H0029FCE6&}!
+Dialogue: 1,0:00:39.72,0:00:42.82,Sub,,0,0,0,,{\an5\pos(540,905)}EMANG IYA {\c&H00EFF3F4&}SWIM{\c&H0029FCE6&}, SWIM
+Dialogue: 1,0:00:42.92,0:00:44.42,Sub,,0,0,0,,{\an5\pos(540,905)}GUA {\c&H00EFF3F4&}KECEWA{\c&H0029FCE6&} SAMA LU, BANG
+Dialogue: 1,0:00:44.47,0:00:46.42,Sub,,0,0,0,,{\an5\pos(540,905)}GUA MANA TAU...
+Dialogue: 2,0:00:00.00,0:00:02.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}ENDING GTA 6
+Dialogue: 2,0:00:08.42,0:00:09.32,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}PILIHAN TERAKHIR
+Dialogue: 2,0:00:13.82,0:00:18.12,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}DIA PILIH NO SURRENDER
+Dialogue: 2,0:00:18.12,0:00:22.12,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}BAD ENDING
+Dialogue: 2,0:00:33.52,0:00:39.52,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}TOMMY TANPA JASON & LUCIA

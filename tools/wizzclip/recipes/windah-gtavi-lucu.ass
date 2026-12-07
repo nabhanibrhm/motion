@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:45.80,Hook,,0,0,0,,{\an2\pos(540,318)\fs68}{\c&H00EFF3F4&}MOMEN PALING LUCU\N{\c&H0029FCE6&}WINDAH MAIN GTA VI
+Dialogue: 0,0:00:00.00,0:00:45.80,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:01.74,0:00:02.44,Sub,,0,0,0,,{\an5\pos(540,905)}KENAPA JADI
+Dialogue: 1,0:00:02.46,0:00:03.30,Sub,,0,0,0,,{\an5\pos(540,905)}TOKO SEPATU {\c&H00EFF3F4&}TERUS{\c&H0029FCE6&}?
+Dialogue: 1,0:00:03.32,0:00:04.22,Sub,,0,0,0,,{\an5\pos(540,905)}KAN UDAH TADI GUE
+Dialogue: 1,0:00:04.24,0:00:04.95,Sub,,0,0,0,,{\an5\pos(540,905)}KE {\c&H00EFF3F4&}TOKO SEPATU{\c&H0029FCE6&}
+Dialogue: 1,0:00:05.10,0:00:05.70,Sub,,0,0,0,,{\an5\pos(540,905)}KENAPA JADI
+Dialogue: 1,0:00:05.72,0:00:06.70,Sub,,0,0,0,,{\an5\pos(540,905)}TOKO SEPATU {\c&H00EFF3F4&}LAGI{\c&H0029FCE6&}?
+Dialogue: 1,0:00:06.90,0:00:08.00,Sub,,0,0,0,,{\an5\pos(540,905)}CUMA DI STREAM GUE
+Dialogue: 1,0:00:08.10,0:00:08.75,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}JASON-NYA GANTENG{\c&H0029FCE6&}
+Dialogue: 1,0:00:08.78,0:00:09.28,Sub,,0,0,0,,{\an5\pos(540,905)}SETUJU GAK?
+Dialogue: 1,0:00:09.44,0:00:10.50,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}VIRALIN{\c&H0029FCE6&} GUYS!
+Dialogue: 1,0:00:10.68,0:00:11.98,Sub,,0,0,0,,{\an5\pos(540,905)}ALIEN NYATA DI {\c&H00EFF3F4&}BUMI{\c&H0029FCE6&}!
+Dialogue: 1,0:00:12.10,0:00:14.05,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}BUKAN AI!{\c&H0029FCE6&}
+Dialogue: 1,0:00:14.16,0:00:15.54,Sub,,0,0,0,,{\an5\pos(540,905)}READY AJA, {\c&H00EFF3F4&}YOLO{\c&H0029FCE6&}
+Dialogue: 1,0:00:15.56,0:00:17.02,Sub,,0,0,0,,{\an5\pos(540,905)}RAMPOK BANK {\c&H00EFF3F4&}KOK TAKUT{\c&H0029FCE6&}
+Dialogue: 1,0:00:23.02,0:00:24.24,Sub,,0,0,0,,{\an5\pos(540,905)}LIHAT, {\c&H00EFF3F4&}NABRAK{\c&H0029FCE6&}
+Dialogue: 1,0:00:24.28,0:00:25.15,Sub,,0,0,0,,{\an5\pos(540,905)}GUE REVIEW NABRAK
+Dialogue: 1,0:00:25.36,0:00:27.40,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}IQ DAN KETENANGAN{\c&H0029FCE6&} YA
+Dialogue: 1,0:00:30.00,0:00:31.55,Sub,,0,0,0,,{\an5\pos(540,905)}IBARAT GUE BANGUN PAGI
+Dialogue: 1,0:00:31.75,0:00:33.05,Sub,,0,0,0,,{\an5\pos(540,905)}GUE MINUM {\c&H00EFF3F4&}AIR PUTIH{\c&H0029FCE6&}
+Dialogue: 1,0:00:33.15,0:00:34.21,Sub,,0,0,0,,{\an5\pos(540,905)}ORANG NORMAL
+Dialogue: 1,0:00:34.23,0:00:34.95,Sub,,0,0,0,,{\an5\pos(540,905)}MINUM AIR PUTIH
+Dialogue: 1,0:00:35.25,0:00:36.70,Sub,,0,0,0,,{\an5\pos(540,905)}NAH, GUE {\c&H00EFF3F4&}DIKEJAR BINTANG 3{\c&H0029FCE6&}
+Dialogue: 1,0:00:36.85,0:00:37.80,Sub,,0,0,0,,{\an5\pos(540,905)}EMANG ADA {\c&H00EFF3F4&}MUSIK{\c&H0029FCE6&}?
+Dialogue: 1,0:00:37.85,0:00:38.75,Sub,,0,0,0,,{\an5\pos(540,905)}EMANG ADA MUSIK
+Dialogue: 1,0:00:38.77,0:00:39.40,Sub,,0,0,0,,{\an5\pos(540,905)}HARUSNYA DI SINI?
+Dialogue: 1,0:00:39.58,0:00:41.10,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}STILL EPIC{\c&H0029FCE6&}, STILL EPIC
+Dialogue: 1,0:00:41.15,0:00:42.85,Sub,,0,0,0,,{\an5\pos(540,905)}FOR ME {\c&H00EFF3F4&}STILL EPIC{\c&H0029FCE6&}
+Dialogue: 1,0:00:43.00,0:00:43.70,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}TROFI EMAS{\c&H0029FCE6&}
+Dialogue: 1,0:00:43.74,0:00:45.75,Sub,,0,0,0,,{\an5\pos(540,905)}TAPI JASON LUCIA-NYA {\c&H00EFF3F4&}MATI{\c&H0029FCE6&}
+Dialogue: 2,0:00:01.60,0:00:05.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #1
+Dialogue: 2,0:00:06.75,0:00:09.30,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #4
+Dialogue: 2,0:00:09.30,0:00:12.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #5
+Dialogue: 2,0:00:14.10,0:00:17.10,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #13
+Dialogue: 2,0:00:21.40,0:00:25.20,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #15
+Dialogue: 2,0:00:27.50,0:00:29.90,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}BEBERAPA DETIK KEMUDIAN
+Dialogue: 2,0:00:29.90,0:00:33.05,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #18
+Dialogue: 2,0:00:36.75,0:00:39.45,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}STREAM #19
+Dialogue: 2,0:00:42.90,0:00:43.70,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}ENDING

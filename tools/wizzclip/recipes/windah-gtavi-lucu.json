@@ -1,0 +1,74 @@
+{
+  "description": "Windah's funniest moments across the whole GTA VI stream series, from the shoe-store running joke on stream #1 to the gold trophy for the bad ending on stream #19 Source = .cache/wizzclip/windah-gtavi-lucu/source.mp4 (also Drive clip-src/windah-gtavi-lucu.mp4): 14 re-framed pieces (scratchpad idea19/lucu/build.py; game 1504x846 at 0,0 and the facecam scaled into 1552,572,368,276) from live1 stream-1944-2100 (S1, Drive), windah-gtavi-ganteng (S4), live5 stream-2316-0014 (S5, Drive), windah-gtavi-kolam (T, K), windah-gtavi-modif (M), windah-gtavi-iq (Q1, Q2), windah-live18/stream-2105-2205 (S18), windah-live19/stream-2108-2208 (S19) and stream-2208-2308 (P1), joined in output order. Cuts: T t 0.10-1.70 = local 0.10-1.70 -> output 0.00-1.60; S1A t 1778.10-1781.50 = local 2.20-5.60 -> output 1.60-5.00; S1B t 1783.50-1785.25 = local 6.20-7.95 -> output 5.00-6.75; S4 t 0.55-3.10 = local 8.55-11.10 -> output 6.75-9.30; S5A t 2866.70-2869.40 = local 11.70-14.40 -> output 9.30-12.00; S5B t 2873.20-2875.30 = local 15.00-17.10 -> output 12.00-14.10; K t 6.30-13.60 = local 17.70-25.00 -> output 14.10-21.40; M t 41.30-45.10 = local 25.60-29.40 -> output 21.40-25.20; Q1 t 23.90-26.20 = local 30.00-32.30 -> output 25.20-27.50; Q2 t 0.20-2.60 = local 32.80-35.20 -> output 27.50-29.90; S18 t 2890.05-2896.90 = local 35.80-42.65 -> output 29.90-36.75; S19A t 3125.20-3127.90 = local 43.25-45.95 -> output 36.75-39.45; S19B t 3154.75-3158.20 = local 46.55-50.00 -> output 39.45-42.90; P1 t 2627.30-2630.20 = local 50.60-53.50 -> output 42.90-45.80. Beats in stream order after the frame-0 teaser (kolam WASTED + facepalm): stream #1 'toko sepatu lagi?'; #4 'Jason-nya ganteng'; #5 'alien nyata di bumi, bukan AI'; #13 'YOLO, rampok bank kok takut' -> WASTED; #15 the gold-modded car crash 'gue review nabrak'; #15 'IQ dan ketenangan ya' -> the police car in the river; #18 'orang normal minum air putih, gue dikejar bintang 3'; #19 'emang ada musik? ... still epic'; #19 STORY COMPLETE 'trofi emas tapi Jason Lucia-nya mati'. Word timings from faster-whisper medium (new pieces) and the posted specs' subs. Dropped: bigfoot (no bigfoot on screen), wibu (garage brand sign), the Leonida art card after STORY COMPLETE (a knife on the table, a beer bottle), the 'restart' line (blurred pause menu). Main 45.80 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,572) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'MOMEN PALING LUCU', line 2 Volt 'WINDAH MAIN GTA VI', Audex 68, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-lucu",
+    "youtube": "qE2hvqUhBkM",
+    "url": "https://www.youtube.com/watch?v=qE2hvqUhBkM",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-lucu.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.10:1.70,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=2.20:5.60,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=6.20:7.95,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=8.55:11.10,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=11.70:14.40,setpts=PTS-STARTPTS,fps=30[v5];",
+    "[0:v]trim=15.00:17.10,setpts=PTS-STARTPTS,fps=30[v6];",
+    "[0:v]trim=17.70:25.00,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:v]trim=25.60:29.40,setpts=PTS-STARTPTS,fps=30[v8];",
+    "[0:v]trim=30.00:32.30,setpts=PTS-STARTPTS,fps=30[v9];",
+    "[0:v]trim=32.80:35.20,setpts=PTS-STARTPTS,fps=30[v10];",
+    "[0:v]trim=35.80:42.65,setpts=PTS-STARTPTS,fps=30[v11];",
+    "[0:v]trim=43.25:45.95,setpts=PTS-STARTPTS,fps=30[v12];",
+    "[0:v]trim=46.55:50.00,setpts=PTS-STARTPTS,fps=30[v13];",
+    "[0:v]trim=50.60:53.50,setpts=PTS-STARTPTS,fps=30[v14];",
+    "[0:a]atrim=0.10:1.70,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.50:d=0.1[a1];",
+    "[0:a]atrim=2.20:5.60,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.30:d=0.1[a2];",
+    "[0:a]atrim=6.20:7.95,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.65:d=0.1[a3];",
+    "[0:a]atrim=8.55:11.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.45:d=0.1[a4];",
+    "[0:a]atrim=11.70:14.40,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.60:d=0.1[a5];",
+    "[0:a]atrim=15.00:17.10,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.00:d=0.1[a6];",
+    "[0:a]atrim=17.70:25.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=7.20:d=0.1[a7];",
+    "[0:a]atrim=25.60:29.40,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.70:d=0.1[a8];",
+    "[0:a]atrim=30.00:32.30,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.20:d=0.1[a9];",
+    "[0:a]atrim=32.80:35.20,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.30:d=0.1[a10];",
+    "[0:a]atrim=35.80:42.65,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.75:d=0.1[a11];",
+    "[0:a]atrim=43.25:45.95,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.60:d=0.1[a12];",
+    "[0:a]atrim=46.55:50.00,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.35:d=0.1[a13];",
+    "[0:a]atrim=50.60:53.50,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=2.80:d=0.1[a14];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9][v10][a10][v11][a11][v12][a12][v13][a13][v14][a14]concat=n=14:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:572,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-9.08:measured_TP=0.79:measured_LRA=9.60:measured_thresh=-19.54:offset=0.10:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-lucu.mp4"
+}

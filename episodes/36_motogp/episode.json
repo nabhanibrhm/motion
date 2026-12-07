@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "motogp",
+  "number": 36,
+  "title": "MotoGP 2026: Comeback, Juara, Pensiun",
+  "category": "Olahraga",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "SPORTWIZZ #01",
+      "steps": 7
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "gelar",
+      "file": "scenes/gelar.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "comeback",
+      "file": "scenes/comeback.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "bezzecchi",
+      "file": "scenes/bezzecchi.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "mandalika",
+      "file": "scenes/mandalika.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "pensiun",
+      "file": "scenes/pensiun.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "penutup",
+      "file": "scenes/penutup.js",
+      "bg": "#0E0F12"
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

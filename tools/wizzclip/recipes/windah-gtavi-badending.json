@@ -1,0 +1,72 @@
+{
+  "description": "Windah saved 2 juta and maxed the love meter for the good ending in the final episode, picked No Surrender and still got the bad ending Source = .cache/wizzclip/windah-gtavi-badending/source.mp4 (also Drive clip-src/windah-gtavi-badending.mp4): 9 pieces (T 2363.4-2366.6, A 2071.7-2079.32, B 2186.9-2193.5, C 2222.4-2227.9, D 2287.9-2293.1, E 2302.4-2311.0, G 2357.4-2368.6, I 2408.3-2412.8, J 2415.2-2420.0) of windah-live19/stream-2208-2308.mp4 (h4) in output order, 1080p30 re-encoded and joined. Cuts: T t 2364.00-2366.00 = local 0.60-2.60 -> output 0.00-2.00; A t 2072.30-2078.72 = local 3.80-10.22 -> output 2.00-8.42; B t 2187.50-2192.90 = local 11.42-16.82 -> output 8.42-13.82; C t 2223.00-2227.30 = local 18.02-22.32 -> output 13.82-18.12; D t 2288.50-2292.50 = local 23.52-27.52 -> output 18.12-22.12; E t 2303.00-2310.40 = local 28.72-36.12 -> output 22.12-29.52; G t 2358.00-2368.00 = local 37.32-47.32 -> output 29.52-39.52; I t 2408.90-2412.20 = local 48.52-51.82 -> output 39.52-42.82; J t 2415.80-2419.40 = local 53.02-56.62 -> output 42.82-46.42. Beats in stream order: frame-0 teaser (h4 39:24, the epilogue with Tommy and Windah's hands on his head); 'good or bad ending? ... Kel, I miss you' (34:32-34:38); the frozen choice SWIM FOR IT / NO SURRENDER and Windah's 'never surrender ... I love you so much, Lou' (36:27-36:33); the roadblock (37:03-37:07); Windah's hands on his head over a fully blurred screen (38:08-38:12); 'gue udah 2 juta, hatinya udah lengkap' over the aerial (38:23-38:30); Tommy and 'No, Tommy!' (39:18-39:28); 'swim, swim' and 'gua kecewa sama lu bang ... gua mana tau' (40:09-40:19). Word timings from faster-whisper medium. CUT: the shooting and the bloodied car (37:08-38:22, only cut D's blurred cam shot), Lucia's 'what the f-' (34:39), 'anjing' (37:27), the bare-shoulder door shot (38:46), the beer bottle (39:42-39:48), 'cuk' (39:47, 40:19.5); credit names blurred (E) or off screen; the game subtitle bar sits below the gameplay crop. Main 46.42 s + 4.0 s outro. Short format (user, 19 Nov: clips 45-60 s lost viewers at ~10 s, so aim for 20-30 s, payoff first). Facecam-below layout (windah_recipe.py layout 'face'): gameplay = source crop 1504x846 at (0,0) scaled to 1080x608 at y364 (the corner facecam is outside the crop, no blur), Windah's facecam = source crop 368x276 at (1552,572) scaled to 520x390 in a 4 px Volt frame, centred at x276, y994-1392, clear of TikTok's bottom caption area and right icon column; hook line 1 Paper 'UDAH 2 JUTA, HATI PENUH', line 2 Volt 'TETEP BAD ENDING', Audex 60, bottom-anchored at y318; credit tag y326; subs at y905 over the lower gameplay panel. Word timings from faster-whisper medium on boosted audio. Cuts on input 0 stay in source order; an earlier-shown later moment has its own seeked input.",
+  "campaign": "motionklip",
+  "campaign_brief": "Windah GTA VI",
+  "source": {
+    "slug": "windah-gtavi-badending",
+    "youtube": "qE2hvqUhBkM",
+    "url": "https://www.youtube.com/watch?v=qE2hvqUhBkM",
+    "section": null
+  },
+  "inputs": [
+    {
+      "path": "source",
+      "args": [
+        "-threads",
+        "3"
+      ]
+    },
+    {
+      "path": "campaign:watermark-windah-gtavi.png"
+    },
+    {
+      "path": "campaign:../../../../.cache/wizzclip/windah-gtavi/GTAVI_OutroVideo.mov"
+    }
+  ],
+  "subtitles": "windah-gtavi-badending.ass",
+  "fontsdir": "tools/wizzclip/fonts",
+  "fonts": [
+    "Audex-Regular.ttf"
+  ],
+  "filter_complex": [
+    "[0:v]trim=0.60:2.60,setpts=PTS-STARTPTS,fps=30[v1];",
+    "[0:v]trim=3.80:10.22,setpts=PTS-STARTPTS,fps=30[v2];",
+    "[0:v]trim=11.42:16.82,setpts=PTS-STARTPTS,fps=30[v3];",
+    "[0:v]trim=18.02:22.32,setpts=PTS-STARTPTS,fps=30[v4];",
+    "[0:v]trim=23.52:27.52,setpts=PTS-STARTPTS,fps=30,split=2[b5a][b5b];",
+    "[b5b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b5c];",
+    "[b5a][b5c]overlay=0:0:enable='gte(t,0.00)'[v5];",
+    "[0:v]trim=28.72:36.12,setpts=PTS-STARTPTS,fps=30,split=2[b6a][b6b];",
+    "[b6b]crop=680:240:640:420,boxblur=luma_radius=30:luma_power=3[b6c];",
+    "[b6a][b6c]overlay=640:420:enable='gte(t,0.00)'[v6];",
+    "[0:v]trim=37.32:47.32,setpts=PTS-STARTPTS,fps=30[v7];",
+    "[0:v]trim=48.52:51.82,setpts=PTS-STARTPTS,fps=30,split=2[b8a][b8b];",
+    "[b8b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b8c];",
+    "[b8a][b8c]overlay=0:0:enable='gte(t,2.50)'[v8];",
+    "[0:v]trim=53.02:56.62,setpts=PTS-STARTPTS,fps=30,split=2[b9a][b9b];",
+    "[b9b]crop=1504:846:0:0,boxblur=luma_radius=30:luma_power=3[b9c];",
+    "[b9a][b9c]overlay=0:0:enable='gte(t,0.00)'[v9];",
+    "[0:a]atrim=0.60:2.60,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=1.90:d=0.1[a1];",
+    "[0:a]atrim=3.80:10.22,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=6.32:d=0.1[a2];",
+    "[0:a]atrim=11.42:16.82,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=5.30:d=0.1[a3];",
+    "[0:a]atrim=18.02:22.32,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=4.20:d=0.1[a4];",
+    "[0:a]atrim=23.52:27.52,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.90:d=0.1[a5];",
+    "[0:a]atrim=28.72:36.12,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=7.30:d=0.1[a6];",
+    "[0:a]atrim=37.32:47.32,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=9.90:d=0.1[a7];",
+    "[0:a]atrim=48.52:51.82,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.20:d=0.1[a8];",
+    "[0:a]atrim=53.02:56.62,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.04,afade=t=out:st=3.50:d=0.1[a9];",
+    "[v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9]concat=n=9:v=1:a=1[cv][ca];",
+    "[cv]split=2[cg][cf];",
+    "[cg]crop=1504:846:0:0,scale=1080:608:flags=lanczos,pad=1080:1920:0:364:color=0x0E0F12,format=yuv420p[gm];",
+    "[cf]crop=368:276:1552:572,scale=520:390:flags=lanczos,pad=528:398:4:4:color=0xE6FC29,format=yuv420p[fc];",
+    "[gm][fc]overlay=276:994:shortest=1,format=yuv420p[stk];",
+    "[stk]subtitles={ass}:fontsdir={fontsdir}[subd];",
+    "[subd][1:v]overlay=0:0,format=yuv420p,setsar=1[vm];",
+    "[2:v]scale=1080:1920,fps=30,setsar=1,format=yuv420p[vo];",
+    "[ca]aresample=48000,aformat=channel_layouts=stereo[am];",
+    "[2:a]atrim=0:4.0,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[ao];",
+    "[vm][am][vo][ao]concat=n=2:v=1:a=1[v][ra];",
+    "[ra]loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=-9.87:measured_TP=0.55:measured_LRA=20.70:measured_thresh=-22.20:offset=0.11:linear=true,asetpts=N/SR/TB[a]"
+  ],
+  "output": "windah-gtavi-badending.mp4"
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "jokowi",
+  "number": 34,
+  "title": "Jokowi: Saya Tidak Perintahkan Makar",
+  "category": "Berita",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "HOTWIZZ #15",
+      "steps": 6
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hw-hook",
+      "props": {
+        "label": "BUKA SUARA",
+        "kicker": "VIDEO JOKOWI · JUMAT MALAM 4 DES",
+        "headline": "JOKOWI:\n*SAYA TIDAK PERINTAHKAN*",
+        "claim": "Bantah perintahkan *penyadapan, makar* dan pembunuhan terhadap Prabowo",
+        "tag": "PERNYATAAN JOKOWI · DIKUTIP REPUBLIKA, IDN TIMES",
+        "person": {
+          "name": "Joko Widodo",
+          "role": "Presiden ke-7 RI",
+          "photo": "people/jokowi.jpg",
+          "credit": "Kemensetneg RI (domain publik)"
+        },
+        "cue": "menegaskan",
+        "stamp": {
+          "text": "DIBANTAH",
+          "cue": "pembunuhan"
+        },
+        "introCover": true
+      }
+    },
+    {
+      "id": "tahu",
+      "template": "hw-quote",
+      "props": {
+        "label": "KATA JOKOWI",
+        "kicker": "VIDEO DI AKUN PRIBADI · 4 DES",
+        "person": {
+          "name": "Joko Widodo",
+          "role": "Presiden ke-7 RI",
+          "photo": "people/jokowi.jpg",
+          "credit": "Kemensetneg RI (domain publik)"
+        },
+        "quote": "Saya sendiri baru mengetahui soal dugaan penyadapan dan makar ini setelah informasi berkembang di ruang publik",
+        "source": "Republika, IDN Times, Warta Kepri",
+        "date": "4 Des 2026",
+        "cue": "video"
+      }
+    },
+    {
+      "id": "tanya",
+      "template": "hw-art",
+      "props": {
+        "label": "MENURUT KAMU?",
+        "kicker": "TULIS DI KOMENTAR",
+        "art": "gavel",
+        "headline": "CUKUP\n*MENJAWAB?*",
+        "sub": "Kasus masih disidik Bareskrim",
+        "cue": "cukup"
+      }
+    },
+    {
+      "id": "dekat",
+      "template": "hw-resmi",
+      "props": {
+        "label": "ORANG DEKAT",
+        "kicker": "DIMINTAI KETERANGAN BARESKRIM",
+        "title": "ORANG DEKAT DIPERIKSA",
+        "items": [
+          {
+            "text": "Budi Arie, *Ketum Projo*",
+            "source": "Republika (4 Des), IDN Times (27 Nov)",
+            "cue": "Budi"
+          },
+          {
+            "text": "Ajudan dan *mantan asisten pribadi*",
+            "source": "Republika (4 Des), IDN Times (27 Nov)",
+            "cue": "ajudannya"
+          },
+          {
+            "text": "Kata Jokowi: *itu wajar*",
+            "source": "IDN Times, Republika (4 Des)",
+            "cue": "wajar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kasus",
+      "template": "hw-resmi",
+      "props": {
+        "label": "KASUSNYA",
+        "kicker": "KASUS PENYADAPAN · BARESKRIM",
+        "title": "YANG SUDAH DIKETAHUI",
+        "items": [
+          {
+            "text": "4 perwira tinggi polisi *tersangka penyadapan*",
+            "source": "Antara (17 Nov), Warta Kepri (4 Des)",
+            "cue": "empat"
+          },
+          {
+            "text": "Jokowi *tidak ada* di daftar tersangka",
+            "source": "daftar tersangka: Antara (17 Nov), Warta Kepri (4 Des)",
+            "cue": "daftar"
+          },
+          {
+            "text": "Gibran mundur *12 Nov* · MPR pilih wapres *11 Des*",
+            "source": "Katadata, FIN (12 Nov) · detik, CNN Indonesia (23 Nov)",
+            "cue": "Gibran"
+          }
+        ]
+      }
+    },
+    {
+      "id": "penutup",
+      "template": "hw-cover",
+      "props": {
+        "label": "UPDATE",
+        "lines": [
+          {
+            "text": "JAWAB DI KOMENTAR",
+            "style": "kicker",
+            "cue": "Jadi"
+          },
+          {
+            "text": "KAMU *PERCAYA?*",
+            "cue": "percaya"
+          },
+          {
+            "text": "FOLLOW UNTUK UPDATE",
+            "style": "cta",
+            "cue": "follow"
+          }
+        ],
+        "cover": {
+          "title": "JOKOWI:\n*SAYA TIDAK*\n*PERINTAHKAN*",
+          "chip": "KASUS PENYADAPAN & MAKAR",
+          "person": {
+            "name": "Joko Widodo",
+            "role": "Presiden ke-7 RI",
+            "photo": "people/jokowi.jpg",
+            "credit": "Kemensetneg RI (domain publik)"
+          }
+        }
+      }
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

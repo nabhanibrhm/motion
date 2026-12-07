@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Audex,92,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Sub,Audex,72,&H0029FCE6,&H0029FCE6,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1
+Style: Tag,Audex,30,&H0099908C,&H0099908C,&H00120F0E,&H00120F0E,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:48.00,Hook,,0,0,0,,{\an2\pos(540,318)\fs60}{\c&H00EFF3F4&}PILIH SWIM FOR IT\N{\c&H0029FCE6&}JASON DIPENJARA 2 TAHUN
+Dialogue: 0,0:00:00.00,0:00:48.00,Tag,,0,0,0,,{\an8\pos(540,326)}WINDAH BASUDARA · GTA VI
+Dialogue: 1,0:00:03.70,0:00:04.85,Sub,,0,0,0,,{\an5\pos(540,905)}GUYS, {\c&H00EFF3F4&}SWIM FOR IT{\c&H0029FCE6&}
+Dialogue: 1,0:00:04.88,0:00:06.55,Sub,,0,0,0,,{\an5\pos(540,905)}OR NO SURRENDER!
+Dialogue: 1,0:00:07.40,0:00:10.45,Sub,,0,0,0,,{\an5\pos(540,905)}TIGA, DUA, SATU...
+Dialogue: 1,0:00:10.50,0:00:11.80,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}LONCAT!{\c&H0029FCE6&}
+Dialogue: 1,0:00:18.40,0:00:20.15,Sub,,0,0,0,,{\an5\pos(540,905)}JASON DI {\c&H00EFF3F4&}PENJARA{\c&H0029FCE6&} BENERAN
+Dialogue: 1,0:00:20.30,0:00:22.65,Sub,,0,0,0,,{\an5\pos(540,905)}TOMMY PUNYA {\c&H00EFF3F4&}ORANG TUA{\c&H0029FCE6&}
+Dialogue: 1,0:00:22.90,0:00:27.50,Sub,,0,0,0,,{\an5\pos(540,905)}TOMMY, OH MY GOD, TOMMY!
+Dialogue: 1,0:00:27.60,0:00:28.95,Sub,,0,0,0,,{\an5\pos(540,905)}DENGAN UANG {\c&H00EFF3F4&}2 JUTA{\c&H0029FCE6&}
+Dialogue: 1,0:00:31.30,0:00:32.75,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}2 TAHUN{\c&H0029FCE6&} KEMUDIAN
+Dialogue: 1,0:00:32.95,0:00:35.10,Sub,,0,0,0,,{\an5\pos(540,905)}ITU SUDAH SELESAI
+Dialogue: 1,0:00:36.30,0:00:38.65,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}MINUS 2,5 JUTA{\c&H0029FCE6&}
+Dialogue: 1,0:00:38.95,0:00:40.50,Sub,,0,0,0,,{\an5\pos(540,905)}JASON {\c&H00EFF3F4&}BEBAS{\c&H0029FCE6&}?!
+Dialogue: 1,0:00:44.70,0:00:46.75,Sub,,0,0,0,,{\an5\pos(540,905)}JASON, TOMMY DAN LUCIA
+Dialogue: 1,0:00:46.80,0:00:47.95,Sub,,0,0,0,,{\an5\pos(540,905)}{\c&H00EFF3F4&}KELUARGA CEMARA{\c&H0029FCE6&}
+Dialogue: 2,0:00:02.00,0:00:06.60,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}PILIHAN TERAKHIR
+Dialogue: 2,0:00:13.00,0:00:15.00,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}LUCIA LOLOS, JASON KETANGKAP
+Dialogue: 2,0:00:15.00,0:00:18.20,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}JASON MASUK PENJARA
+Dialogue: 2,0:00:32.80,0:00:36.30,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}ABE: UDAH BERES
+Dialogue: 2,0:00:40.60,0:00:42.50,Sub,,0,0,0,,{\an5\pos(540,450)\fs52}{\c&H00EFF3F4&}JASON BEBAS!
