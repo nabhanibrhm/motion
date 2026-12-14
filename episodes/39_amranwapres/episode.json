@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "amranwapres",
+  "number": 39,
+  "title": "Amran Resmi Jadi Wapres",
+  "category": "Berita",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "HOTWIZZ #16",
+      "steps": 6
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hw-hook",
+      "props": {
+        "label": "WAPRES BARU",
+        "kicker": "PARIPURNA MPR · JUMAT 11 DES",
+        "headline": "AMRAN\n*RESMI WAPRES*",
+        "claim": "Gantikan Gibran, untuk *sisa masa jabatan* sampai 2029",
+        "tag": "DILANTIK DI SIDANG PARIPURNA MPR",
+        "person": {
+          "name": "Andi Amran Sulaiman",
+          "role": "Wakil Presiden RI",
+          "photo": "people/amran.jpg",
+          "credit": "Badan Pangan Nasional (domain publik)"
+        },
+        "cue": "wakil",
+        "stamp": {
+          "text": "DILANTIK",
+          "cue": "menggantikan"
+        },
+        "introCover": true
+      }
+    },
+    {
+      "id": "tanya",
+      "template": "hw-art",
+      "props": {
+        "label": "MENURUT KAMU?",
+        "kicker": "TULIS DI KOMENTAR",
+        "art": "istana",
+        "headline": "AMRAN\n*COCOK?*",
+        "sub": "Dari Menteri Pertanian ke wapres",
+        "cue": "cocok"
+      }
+    },
+    {
+      "id": "proses",
+      "template": "hw-resmi",
+      "props": {
+        "label": "CARA DIPILIH",
+        "kicker": "MPR · 11 DES",
+        "title": "BEGINI PROSESNYA",
+        "items": [
+          {
+            "text": "Dipilih lewat *musyawarah mufakat*",
+            "source": "detik, Askara (11 Des)",
+            "cue": "musyawarah"
+          },
+          {
+            "text": "Sugiono *mempersilakan* Amran",
+            "source": "Askara, Suara Garut (11 Des)",
+            "cue": "Sugiono"
+          },
+          {
+            "text": "Disaksikan *Presiden Prabowo*",
+            "source": "Batam Pos, JawaPos (11 Des)",
+            "cue": "Prabowo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gibran",
+      "template": "hw-resmi",
+      "props": {
+        "label": "GIBRAN",
+        "kicker": "MUNDUR 12 NOV",
+        "title": "SOAL GIBRAN",
+        "items": [
+          {
+            "text": "Gibran *hadir* di pelantikan",
+            "source": "ANTARA, Inilah (11 Des)",
+            "cue": "hadir"
+          },
+          {
+            "text": "Mundur *atas permintaan sendiri*",
+            "source": "detik, RRI, Viva (12 Nov)",
+            "cue": "permintaan"
+          },
+          {
+            "text": "Surat *tanpa alasan rinci*",
+            "source": "detik, Riau Pos (12 Nov)",
+            "cue": "rinci"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pertama",
+      "template": "hw-resmi",
+      "props": {
+        "label": "HARI PERTAMA",
+        "kicker": "SABTU 12 DES",
+        "title": "HARI PERTAMA",
+        "items": [
+          {
+            "text": "Pagi ke *Kementerian Pertanian*",
+            "source": "detik, Herald.id (12 Des)",
+            "cue": "Kementerian"
+          },
+          {
+            "text": "Lalu terbang ke *Makassar*",
+            "source": "detik, MemoIndonesia (12 Des)",
+            "cue": "Makassar"
+          },
+          {
+            "text": "Dan *Wamena*, Papua Pegunungan",
+            "source": "detik, Murianews (12 Des)",
+            "cue": "Wamena"
+          }
+        ]
+      }
+    },
+    {
+      "id": "penutup",
+      "template": "hw-cover",
+      "props": {
+        "label": "UPDATE",
+        "lines": [
+          {
+            "text": "JAWAB DI KOMENTAR",
+            "style": "kicker",
+            "cue": "Jadi"
+          },
+          {
+            "text": "AMRAN *COCOK?*",
+            "cue": "cocok"
+          },
+          {
+            "text": "FOLLOW UNTUK UPDATE",
+            "style": "cta",
+            "cue": "follow"
+          }
+        ],
+        "cover": {
+          "title": "AMRAN\n*RESMI*\n*WAPRES*",
+          "chip": "GANTIKAN GIBRAN",
+          "person": {
+            "name": "Andi Amran Sulaiman",
+            "role": "Wakil Presiden RI",
+            "photo": "people/amran.jpg",
+            "credit": "Badan Pangan Nasional (domain publik)"
+          }
+        }
+      }
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

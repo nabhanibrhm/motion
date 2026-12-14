@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "vasseur",
+  "number": 41,
+  "title": "Bos Ferrari Fred Vasseur Mundur",
+  "category": "Olahraga",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "SPORTWIZZ #04",
+      "steps": 7
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "alasan",
+      "file": "scenes/alasan.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "era",
+      "file": "scenes/era.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "musim",
+      "file": "scenes/musim.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "pengganti",
+      "file": "scenes/pengganti.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "horner",
+      "file": "scenes/horner.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "penutup",
+      "file": "scenes/penutup.js",
+      "bg": "#0E0F12"
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

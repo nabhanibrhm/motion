@@ -1,0 +1,44 @@
+{
+ "alasan-0.wav": {
+  "key": "bf9836b1ebe2094f42c02ed6705b10d9be034a940b7a9ddd05d731d3b3faba59",
+  "sha256": "8386e1c35f7262ff48336794b3f3929b014cdc36120bdf1290e93b58693f6c3c",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 106
+ },
+ "era-0.wav": {
+  "key": "13860ba12a6601d2697f985b7fd8f4fa87bfac4a837a8ec357e9e1136f3afb68",
+  "sha256": "fa1b64dee3f5d11af95143dd6de4dd5d88cd4b985e81678fb86a12147107a8de",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 104
+ },
+ "hook-0.wav": {
+  "key": "9f97489142c9441d3b864b9c2baf5bfbc95af99fe91e2bad8089ca6e59ac99fc",
+  "sha256": "dd8ca0f1640f8586d3d8b59cb888d5dd1403aa1304d8b314674cb989bce20226",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 77
+ },
+ "horner-0.wav": {
+  "key": "74705c0acc0f2c301e11c23a4a69f830fe7e0076d5bacef53e9a16502b6274c1",
+  "sha256": "79113f0e32b2120caa44529c822f39d5c46d280dc6a90f8d0be0f10e7083d378",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 79
+ },
+ "musim-0.wav": {
+  "key": "ce5120c2717e378ba94825aef04c2b6e51fc3340c1b7d9a0fae9c239f9cacc12",
+  "sha256": "f27f063c940edf22a8ea50cdb06e3b49570df604df1838f003362e461c1b1550",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 145
+ },
+ "pengganti-0.wav": {
+  "key": "04cfbb0db4b51d1075ffdaff7c3cc6fbbd214c1067e22d2e41d1750cb9eb1d58",
+  "sha256": "85ab908cccb6ab9a4ec47d9873ae507f8366a59be30f00bec6c70c4545eeef15",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 99
+ },
+ "penutup-0.wav": {
+  "key": "b677a7a94329c47a01a4f3f021cf0d7dbafebd1fc643d6629764e60dfba6c651",
+  "sha256": "a2c6c66317aee5bdaeb1fabd74a75d6e5422814a89c6bac5804e10e75a9e2553",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 89
+ }
+}

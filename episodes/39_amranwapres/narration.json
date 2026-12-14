@@ -1,0 +1,89 @@
+{
+  "source": "cartesia",
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "Amran Resmi Jadi Wapres"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Amran Sulaiman resmi jadi wakil presiden, menggantikan Gibran yang mundur bulan lalu."
+        }
+      ]
+    },
+    {
+      "id": "tanya",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Dari Menteri Pertanian ke kursi wapres. Menurut kamu, Amran cocok? Tulis di komentar."
+        }
+      ]
+    },
+    {
+      "id": "proses",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Sidang MPR Jumat memilihnya lewat musyawarah mufakat, setelah Sugiono mempersilakan Amran. Pelantikannya disaksikan Presiden Prabowo."
+        }
+      ]
+    },
+    {
+      "id": "gibran",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Gibran ikut hadir. Di suratnya, ia mundur atas permintaan sendiri, tanpa alasan yang rinci."
+        }
+      ]
+    },
+    {
+      "id": "pertama",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Hari pertamanya, Sabtu pagi, Amran mampir ke Kementerian Pertanian, lalu terbang ke Makassar dan Wamena."
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Jadi, Amran cocok jadi wapres atau tidak? Jawab di komentar, dan follow untuk update."
+        }
+      ]
+    }
+  ]
+}

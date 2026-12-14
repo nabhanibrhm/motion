@@ -1,0 +1,56 @@
+{
+ "b0-0.wav": {
+  "key": "f7684ad917e1ea044dae8d3c333da167e10d844abb8f037d7945f724ef260224",
+  "sha256": "175819ee3c75989b7deb1c8000b1ca02f4a5a48e2a479654fcffa03690658d0e",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 84
+ },
+ "b1-0.wav": {
+  "key": "1bf8260def4e6b02ecb987aa7c9a568581a24838164923cfc95fcbdd382c0a1b",
+  "sha256": "42795232a8df1ce1b79d5373787f2237e2caddf2cbf9b997c7caf052bba9c50c",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 90
+ },
+ "b2-0.wav": {
+  "key": "a7a8c5487d8a6d63f33be0f2d5180f6bc91ec47c17af967da3d9c48779faf7fb",
+  "sha256": "3fa64a5de08148a1616214e8312bf1f600dc0822d1c2ba9536b96c826ae9c930",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 74
+ },
+ "b3-0.wav": {
+  "key": "ee3398af87237b606f97f9945b70a0b533d5b90418c553c31672f35bda1ca996",
+  "sha256": "3fe315e952c9df546e880824cb418001069d909bc6c385de1f6ffc1f67c09cb1",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 67
+ },
+ "b4-0.wav": {
+  "key": "e85c9854d1e013f0a2d0a67164a822cf16ff4f8ef936f735cb8e2dd6adf49398",
+  "sha256": "6da6c77cbae70f27b23bbaf8069087e6994b2d3319b323867b57345c049bcce6",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 115
+ },
+ "b5-0.wav": {
+  "key": "3ec8f4ed8360d575e1b57da6162b554fa247c7f383cf3338b94d361363e948b8",
+  "sha256": "9ec035f5d1c5e41aeafbe61c241a8cf75a7da4b89cb590c247aa97e810d2550c",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 83
+ },
+ "b6-0.wav": {
+  "key": "f7a78897acd4229ad35e8fead8bc44a6f20e271a61c013a8e2d4075558a4815f",
+  "sha256": "7cad93f808fbce145177b7df13ded1fdf68e5298c5c2590970aa7437e61ea6cc",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 91
+ },
+ "b7-0.wav": {
+  "key": "122ea040f1010c3b09bfbdaf7d26e7a2352fbeb9b3bb15a7284bd7e0e1bca4d2",
+  "sha256": "ce5882ddd44bf874f827529eb5c71e02ca6f25f3abd914b276032b7190d944da",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 81
+ },
+ "b8-0.wav": {
+  "key": "bee00420f904632f229766cdcfabadf005ceb0e79faf2bd8ddcd0805effcce66",
+  "sha256": "4e81b3342df3bb7cb31856e776e21602ec0fa77e849de536bf6b09e78bf8604b",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 59
+ }
+}

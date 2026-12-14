@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "transjakarta",
+  "number": 40,
+  "title": "Tarif TransJakarta Naik Januari: Kamu Kena?",
+  "category": "Transportasi",
+  "theme": "casefile",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "KASUS #20",
+      "steps": 4,
+      "name": "TARIF TRANSJAKARTA NAIK"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "sfx": [
+        {
+          "at": "0",
+          "file": "pop-in",
+          "vol": 0.2
+        },
+        {
+          "at": "word:Januari",
+          "file": "stamp",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "id": "fakta",
+      "file": "scenes/fakta.js",
+      "sfx": [
+        {
+          "at": "word:besarannya",
+          "file": "tick",
+          "vol": 0.2
+        },
+        {
+          "at": "word:usulan",
+          "file": "tick",
+          "vol": 0.2
+        },
+        {
+          "at": "word:komentar",
+          "file": "tick",
+          "vol": 0.2
+        },
+        {
+          "at": "word:golongan",
+          "file": "tick",
+          "vol": 0.2
+        }
+      ]
+    },
+    {
+      "id": "sisi",
+      "file": "scenes/sisi.js",
+      "sfx": [
+        {
+          "at": "word:aturan",
+          "file": "pop-in",
+          "vol": 0.2
+        },
+        {
+          "at": "word:bonus",
+          "file": "pop-in",
+          "vol": 0.2
+        },
+        {
+          "at": "word:KRL",
+          "file": "tick",
+          "vol": 0.2
+        }
+      ]
+    },
+    {
+      "id": "vonis",
+      "file": "scenes/vonis.js",
+      "sfx": [
+        {
+          "at": "word:ditutup",
+          "file": "stamp",
+          "vol": 0.45
+        },
+        {
+          "at": "word:Tulis",
+          "file": "pop-in",
+          "vol": 0.1
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

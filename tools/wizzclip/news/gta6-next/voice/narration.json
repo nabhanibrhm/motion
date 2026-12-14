@@ -1,0 +1,103 @@
+{
+ "source": "cartesia",
+ "cartesia": {
+  "say": {
+   "GTA": "ji ti ei",
+   "PC": "pi si",
+   "L.A. Noire": "el ei nwar",
+   "update": "apdet",
+   "online": "onlain",
+   "Rockstar": "Rokstar"
+  }
+ },
+ "speakers": {
+  "wec": {
+   "cartesia": {
+    "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90"
+   }
+  }
+ },
+ "sections": [
+  {
+   "id": "b0",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Mode online GTA enam belum punya tanggal rilis. Ini yang resmi, dan yang hoaks."
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Laporan media menyebut mode online baru datang tahun depan, tapi Rockstar belum konfirmasi."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Kabar online rilis tanggal tiga Desember? Itu hoaks, nggak ada yang rilis."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Kamu lebih nunggu mode online, atau versi PC? Tulis di komentar."
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Versi PC belum diumumkan Rockstar, tapi surat penghapusan versi PC bocoran menyebut \"sebelum rilis komersial\"."
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Sementara itu, dua update sudah keluar, isinya perbaikan bug, belum ada konten baru."
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Dengan penjualan hari pertama hampir empat miliar dolar, wajar orang nanya game berikutnya."
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Game berikutnya? Bos penerbit Rockstar cuma bilang, nanti diumumkan pada waktunya."
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "lines": [
+    {
+     "speaker": "wec",
+     "text": "Jadi, kamu tim nunggu online atau PC? Jawab di komentar."
+    }
+   ]
+  }
+ ]
+}

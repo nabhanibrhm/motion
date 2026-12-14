@@ -1,0 +1,88 @@
+{
+  "_note": "8 Dec 2026. 'Setelah GTA 6, apa selanjutnya?' Script + two-outlet sources in script.md. Footage: Rockstar 'An Extended Look' gameplay (.cache/wizzclip/gta6-trailer/extended.mp4, tJbzMqJGH4k, not in git), shot cuts found with ffmpeg scene detection; 'win' = clean shot length. Police-chase shots (844-870, guns), club/pool/night-airfield shots and the 1010 alley shot are avoided. Voice: Nisa (wec), Cartesia. 'Rockstar' may be named (user, 8 Dec).",
+  "title": "SETELAH *GTA 6*, APA LAGI?",
+  "category": "GAMING",
+  "kind": "BERITA",
+  "music": false,
+  "sfxDefault": false,
+  "coverSfx": false,
+  "narration": {
+    "speaker": "wec",
+    "tail": 0.25,
+    "say": {
+      "GTA": "ji ti ei",
+      "PC": "pi si",
+      "L.A. Noire": "el ei nwar",
+      "update": "apdet",
+      "online": "onlain",
+      "Rockstar": "Rokstar"
+    }
+  },
+  "sources": ["Bloomberg", "Deadline", "GTABase"],
+  "beats": [
+    {
+      "big": "ONLINE?",
+      "text": "GTA 6 Online *belum ada tanggal*",
+      "sub": "Yang resmi vs yang hoaks",
+      "say": "Mode online GTA enam belum punya tanggal rilis. Ini yang resmi, dan yang hoaks.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1127.8, "win": 10.9 }
+    },
+    {
+      "big": "2027?",
+      "text": "Dikabarkan *tahun depan*",
+      "sub": "Laporan media, Rockstar belum konfirmasi",
+      "say": "Laporan media menyebut mode online baru datang tahun depan, tapi Rockstar belum konfirmasi.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1062.0, "win": 5.4 }
+    },
+    {
+      "big": "HOAKS",
+      "text": "Online rilis *3 Desember*",
+      "sub": "Tidak pernah diumumkan",
+      "say": "Kabar online rilis tanggal tiga Desember? Itu hoaks, nggak ada yang rilis.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1115.0, "win": 4.1 }
+    },
+    {
+      "big": "KAMU?",
+      "text": "Nunggu *Online* atau *PC*?",
+      "sub": "Tulis di komentar",
+      "say": "Kamu lebih nunggu mode online, atau versi PC? Tulis di komentar.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1092.3, "win": 11.5 }
+    },
+    {
+      "big": "PC?",
+      "text": "Belum diumumkan, *tapi ada petunjuk*",
+      "sub": "\"sebelum rilis komersial\"",
+      "say": "Versi PC belum diumumkan Rockstar, tapi surat penghapusan versi PC bocoran menyebut \"sebelum rilis komersial\".",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1537.5, "win": 10.9 }
+    },
+    {
+      "big": "2 UPDATE",
+      "text": "Cuma *perbaikan bug*",
+      "sub": "Belum ada konten baru",
+      "say": "Sementara itu, dua update sudah keluar, isinya perbaikan bug, belum ada konten baru.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1083.6, "win": 8.2 }
+    },
+    {
+      "big": "$3,79 M",
+      "text": "Penjualan *hari pertama*",
+      "sub": "Angka resmi penerbit",
+      "say": "Dengan penjualan hari pertama hampir empat miliar dolar, wajar orang nanya game berikutnya.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1072.0, "win": 6.0 }
+    },
+    {
+      "big": "GAME BARU?",
+      "text": "Rockstar *belum umumkan*",
+      "sub": "L.A. Noire 2 cuma bocoran",
+      "say": "Game berikutnya? Bos penerbit Rockstar cuma bilang, nanti diumumkan pada waktunya.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1019.9, "win": 6.2 }
+    },
+    {
+      "big": "ONLINE / PC",
+      "text": "Kamu *pilih mana?*",
+      "sub": "Jawab di komentar",
+      "say": "Jadi, kamu tim nunggu online atau PC? Jawab di komentar.",
+      "video": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1013.3, "win": 3.8 }
+    }
+  ],
+  "coverVideo": { "src": ".cache/wizzclip/gta6-trailer/extended.mp4", "start": 1134, "dim": 0.7 }
+}

@@ -1,0 +1,110 @@
+{
+  "comment": "SPORTWIZZ #04 vasseur (script-short.md, sources there). Say map under cartesia.say.",
+  "source": "cartesia",
+  "cartesia": {
+    "say": {
+      "F1": "F satu",
+      "Vasseur": "Vasér",
+      "CEO": "si i o",
+      "Leclerc": "Leklerk",
+      "Vigna": "Vinya",
+      "Benedetto": "Benedeto"
+    }
+  },
+  "speakers": {
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "update",
+      "title": "Bos Ferrari Fred Vasseur Mundur"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Bos Ferrari, Fred Vasseur, mendadak mundur hari ini, dan berlaku saat itu juga."
+        }
+      ]
+    },
+    {
+      "id": "alasan",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Alasannya cuma urusan pribadi, dan kini Ferrari dipegang sementara oleh CEO perusahaan, Benedetto Vigna."
+        }
+      ]
+    },
+    {
+      "id": "era",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Vasseur memimpin sejak awal dua ribu dua puluh tiga, hampir empat musim, tanpa satu pun gelar juara dunia."
+        }
+      ]
+    },
+    {
+      "id": "musim",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Musim ini Ferrari cuma posisi kedua, hampir dua ratus poin di belakang Mercedes. Menurut kamu, siapa yang pantas gantikan dia? Tulis di komentar."
+        }
+      ]
+    },
+    {
+      "id": "pengganti",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Pengganti tetapnya dijanjikan sebelum balapan pertama musim depan, bisa orang dalam atau dari luar."
+        }
+      ]
+    },
+    {
+      "id": "horner",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Nama Christian Horner dikabarkan sempat masuk bursa, tapi belum ada yang resmi."
+        }
+      ]
+    },
+    {
+      "id": "penutup",
+      "chapter": "update",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Jadi, mundurnya Vasseur kabar baik atau buruk buat Hamilton dan Leclerc? Jawab di komentar."
+        }
+      ]
+    }
+  ]
+}

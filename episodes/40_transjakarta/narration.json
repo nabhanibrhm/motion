@@ -1,0 +1,101 @@
+{
+  "comment": "KASUS #20 'Tarif TransJakarta Naik Januari: Kamu Kena?' (script-short.md, sources there). Say map under cartesia.say: top-level say is only read by Supertonic.",
+  "source": "cartesia",
+  "cartesia": {
+    "say": {
+      "TransJakarta": "Trans Jakarta",
+      "KTP": "ka te pe",
+      "MRT": "em er te",
+      "LRT": "el er te",
+      "KRL": "ka er el"
+    }
+  },
+  "speakers": {
+    "mog": {
+      "supertonic": {
+        "voice": "M1",
+        "speed": 1,
+        "range": 1.5
+      },
+      "cartesia": {
+        "speed": 1.08
+      }
+    },
+    "wec": {
+      "supertonic": {
+        "voice": "F2",
+        "speed": 1,
+        "range": 1.4
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "kasus",
+      "title": "Tarif TransJakarta Naik Januari: Kamu Kena?"
+    }
+  ],
+  "defaults": {
+    "lead": 0.15,
+    "tail": 0.1,
+    "gapSameSpeaker": 0.1,
+    "gapNewSpeaker": 0.1,
+    "firstLead": 0.2,
+    "chapterLead": 0.1,
+    "chapterEndTail": 0.1
+  },
+  "sections": [
+    {
+      "id": "hook",
+      "chapter": "kasus",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Kamu naik TransJakarta tiap hari? Tarif tiga ribu lima ratus yang bertahan sejak dua ribu lima akan naik mulai satu Januari."
+        }
+      ]
+    },
+    {
+      "id": "fakta",
+      "chapter": "kasus",
+      "lines": [
+        {
+          "speaker": "mog",
+          "text": "Artinya, ongkos harianmu bakal naik. Tapi besarannya belum ditetapkan. Angka lima ribu rupiah baru sebatas usulan, belum keputusan."
+        },
+        {
+          "speaker": "wec",
+          "text": "Kalau jadi lima ribu, kamu tetap naik? Tulis di komentar."
+        },
+        {
+          "speaker": "mog",
+          "text": "Kabar baiknya, golongan yang gratis bertambah dari lima belas jadi dua puluh satu, termasuk pencari kerja ber-KTP Jakarta."
+        }
+      ]
+    },
+    {
+      "id": "sisi",
+      "chapter": "kasus",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Tapi aturan teknis enam golongan baru masih ditunggu, jadi cara daftarnya belum jelas."
+        },
+        {
+          "speaker": "mog",
+          "text": "Sebelum naik, ada bonus. Tanggal dua puluh empat, dua puluh lima, tiga puluh satu Desember, dan satu Januari, naik TransJakarta, MRT, dan LRT Jakarta cuma satu rupiah. KRL tidak termasuk."
+        }
+      ]
+    },
+    {
+      "id": "vonis",
+      "chapter": "kasus",
+      "lines": [
+        {
+          "speaker": "wec",
+          "text": "Kasus ditutup: tarif TransJakarta naik Januari, nominalnya belum ada. Kalau jadi lima ribu, kamu tetap naik? Tulis di komentar ya!"
+        }
+      ]
+    }
+  ]
+}
