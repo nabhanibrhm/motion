@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "mujurukunci",
+  "number": 42,
+  "title": "Man United Juru Kunci Saat Natal",
+  "category": "Olahraga",
+  "theme": "hotwizz",
+  "narration": "narration.json",
+  "script": "script-short.md",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "runtime": {
+    "profile": "modern",
+    "case": {
+      "id": "SPORTWIZZ #05",
+      "steps": 7
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "file": "scenes/hook.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "poin",
+      "file": "scenes/poin.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "unggul",
+      "file": "scenes/unggul.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "balas",
+      "file": "scenes/balas.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "pochettino",
+      "file": "scenes/pochettino.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "opta",
+      "file": "scenes/opta.js",
+      "bg": "#0E0F12"
+    },
+    {
+      "id": "penutup",
+      "file": "scenes/penutup.js",
+      "bg": "#0E0F12"
+    }
+  ],
+  "audio": {
+    "bed": null,
+    "bedGain": 0.3,
+    "loudness": {
+      "integrated": -14,
+      "truePeak": -1,
+      "range": 11
+    }
+  }
+}

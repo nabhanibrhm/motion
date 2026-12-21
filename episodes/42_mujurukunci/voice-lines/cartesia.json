@@ -1,0 +1,44 @@
+{
+ "balas-0.wav": {
+  "key": "adad956c1172f9f079ea95e1b20adff43611991dfc6239dbe3e69d56b32f6f9e",
+  "sha256": "dec8ce3abb1f332c00507928d3125601f87dd25565e2cd61546d7a026d7c299b",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 114
+ },
+ "hook-0.wav": {
+  "key": "2c3d3c34321e314b3116a39ad739528989006d50532cc51bf38f491760576e61",
+  "sha256": "1a2c775542ba5f5ece71fca823c64964bbf9761ea1f1e4492d15b19b27b729bc",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 168
+ },
+ "opta-0.wav": {
+  "key": "89963e5a0d9cf5a6832c4e5062fa30d547a2835c9166159715352d26cb1f93ea",
+  "sha256": "625dce7c23e070b3ae79d7153cb7f34745d7fa925a53c10a92e78dfea24ec724",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 92
+ },
+ "penutup-0.wav": {
+  "key": "c9f39c0ecb721de8bf2535bece45139ed085c423beac6b9f0a4ccf87d85cda8b",
+  "sha256": "209926ffbaf96bf8bfc566e8da195c41e45644698b1d5983f29444b6ccab9d97",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 56
+ },
+ "pochettino-0.wav": {
+  "key": "9d268713107e59c31e0fe8173c8264397fd2501f6e0dd86ec3de2c32933d21ab",
+  "sha256": "58d51513c04cca7aa20b7491c12c4ab94c55bbc382b219770b4602dd09fa2dce",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 98
+ },
+ "poin-0.wav": {
+  "key": "c9b8a943a5b25afaae7ad3df83567c0cbb8dbeb8dfca1a46d064d0410f27e3de",
+  "sha256": "5e611ebb4cbd7c22e7c448259889ebf243beb44e6af90d1b5a651cc38c47eeaa",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 134
+ },
+ "unggul-0.wav": {
+  "key": "e9f51a7ae274f4aae58c9b30f89479f591f9a64cedf3a1516a5ac040c1ef4af5",
+  "sha256": "c24afe1755469e3d50bcce246dc6055ef5389a7332a3696da00095a94b30f875",
+  "voice": "f3b7c445-d015-40f7-a665-9595e0bc0c90",
+  "chars": 73
+ }
+}
